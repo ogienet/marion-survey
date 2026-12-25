@@ -1,0 +1,47 @@
+name,star,note,mid_transit_utc_at_earth,mid_transit_bjd_tdb,uncertainty_min
+Marion-4 c,EPIC 211904757,,2027-02-27 18:05,2461464.2591,20
+Marion-4 c,EPIC 211904757,,2027-05-14 10:13,2461539.9249,21
+Marion-4 c,EPIC 211904757,,2027-07-29 02:18,2461615.5907,21
+Marion-4 c,EPIC 211904757,,2027-10-12 18:11,2461691.2565,22
+Marion-83 c,EPIC 248604454,,2027-01-01 18:01,2461407.2545,744
+Marion-83 c,EPIC 248604454,,2027-01-05 21:23,2461411.3953,745
+Marion-83 c,EPIC 248604454,,2027-01-10 00:46,2461415.5361,746
+Marion-83 c,EPIC 248604454,,2027-01-14 04:08,2461419.6769,747
+Marion-83 c,EPIC 248604454,,2027-01-18 07:30,2461423.8177,747
+Marion-133 b,EPIC 211711685,,2027-02-06 18:16,2461443.2678,45
+Marion-133 b,EPIC 211711685,,2027-03-28 14:34,2461493.1111,46
+Marion-133 b,EPIC 211711685,,2027-05-17 10:55,2461542.9543,47
+Marion-133 b,EPIC 211711685,,2027-07-06 07:15,2461592.7976,47
+Marion-G15 c,EPIC 206344313,,2027-01-05 23:38,2461411.4823,987
+Marion-G15 c,EPIC 206344313,,2027-01-16 20:56,2461422.3683,990
+Marion-G15 c,EPIC 206344313,,2027-01-27 18:12,2461433.2544,992
+Marion-G15 c,EPIC 206344313,,2027-02-07 15:29,2461444.1404,995
+Marion-G15 c,EPIC 206344313,,2027-02-18 12:45,2461455.0264,997
+Marion-G74 b,EPIC 212621588,for a year of 53.34 days; other years are possible,2027-02-21 12:38,2461458.0311,20
+Marion-G74 b,EPIC 212621588,for a year of 53.34 days; other years are possible,2027-04-15 20:43,2461511.3696,20
+Marion-G74 b,EPIC 212621588,for a year of 53.34 days; other years are possible,2027-06-08 04:54,2461564.7081,20
+Marion-G74 b,EPIC 212621588,for a year of 53.34 days; other years are possible,2027-07-31 13:08,2461618.0466,20
+Marion-G75 b,EPIC 211407372,,2027-01-08 03:07,2461413.6358,33
+Marion-G75 b,EPIC 211407372,,2027-02-19 17:02,2461456.2158,33
+Marion-G75 b,EPIC 211407372,,2027-04-03 07:02,2461498.7958,33
+Marion-G75 b,EPIC 211407372,,2027-05-15 21:03,2461541.3758,34
+Marion-G76 c,EPIC 211970147,every other date fails if the year is twice as long,2027-02-02 01:36,2461438.5734,19
+Marion-G76 c,EPIC 211970147,every other date fails if the year is twice as long,2027-04-11 18:13,2461507.2615,19
+Marion-G76 c,EPIC 211970147,every other date fails if the year is twice as long,2027-06-19 10:53,2461575.9496,20
+Marion-G76 c,EPIC 211970147,every other date fails if the year is twice as long,2027-08-27 03:25,2461644.6377,20
+Marion-G77 b,EPIC 211514919,,2027-02-06 12:59,2461443.0477,151
+Marion-G77 b,EPIC 211514919,,2027-03-28 21:02,2461493.3802,154
+Marion-G77 b,EPIC 211514919,,2027-05-18 05:08,2461543.7128,156
+Marion-G77 b,EPIC 211514919,,2027-07-07 13:12,2461594.0453,158
+outer planet of EPIC 211711685,EPIC 211711685,"outer planet of Marion-133, for a year of 196.26 days; no number, others saw a dip first",2027-02-27 06:02,2461463.7572,26
+outer planet of EPIC 211711685,EPIC 211711685,"outer planet of Marion-133, for a year of 196.26 days; no number, others saw a dip first",2027-09-11 12:34,2461660.0195,27
+outer planet of EPIC 211711685,EPIC 211711685,"outer planet of Marion-133, for a year of 196.26 days; no number, others saw a dip first",2028-03-25 18:40,2461856.2818,29
+planet of EPIC 212157852,EPIC 212157852,"no number, other teams followed the star",2027-03-08 22:23,2461473.4377,21
+planet of EPIC 212157852,EPIC 212157852,"no number, other teams followed the star",2027-06-08 20:55,2461565.3683,21
+planet of EPIC 212157852,EPIC 212157852,"no number, other teams followed the star",2027-09-08 19:16,2461657.2989,22
+planet of EPIC 212563850,EPIC 212563850,"for a year of 85.15 days, others are possible; no number, others listed a second planet",2027-02-27 20:33,2461464.3611,28
+planet of EPIC 212563850,EPIC 212563850,"for a year of 85.15 days, others are possible; no number, others listed a second planet",2027-05-24 00:02,2461549.5064,28
+planet of EPIC 212563850,EPIC 212563850,"for a year of 85.15 days, others are possible; no number, others listed a second planet",2027-08-17 03:42,2461634.6517,29
+planet of EPIC 211351097,EPIC 211351097,"for a year of 53.02 days, others are possible; no number, others saw both dips",2027-02-20 03:28,2461456.6504,32
+planet of EPIC 211351097,EPIC 211351097,"for a year of 53.02 days, others are possible; no number, others saw both dips",2027-04-14 04:05,2461509.6728,32
+planet of EPIC 211351097,EPIC 211351097,"for a year of 53.02 days, others are possible; no number, others saw both dips",2027-06-06 04:44,2461562.6952,33

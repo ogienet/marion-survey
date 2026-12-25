@@ -1,0 +1,19 @@
+name,sector,light_curve,predicted_transit_bjd,depth_ppm,err_ppm,expected_ppm,note
+Marion-4 b,72,QLP,2460262.061,5248,2888,860,
+Marion-133 b,45,SPOC,2459549.224,-340,396,211,
+Marion-133 b,45,TESS-SPOC,2459549.224,-439,313,211,
+Marion-133 b,45,QLP,2459549.224,-445,455,211,
+Marion-G75 b,34,QLP,2459242.055,,1651,1986,no usable light at that time
+Marion-G75 b,45,QLP,2459540.115,3219,1638,1986,
+Marion-G75 b,72,QLP,2460263.975,1492,1669,1986,
+Marion-G76 c,44,SPOC,2459515.307,512,719,571,
+Marion-G76 c,72,SPOC,2460270.876,-105,878,571,
+Marion-G76 c,44,TESS-SPOC,2459515.307,150,628,571,
+Marion-G76 c,72,TESS-SPOC,2460270.876,-826,772,571,
+Marion-G76 c,44,QLP,2459515.307,-670,1943,571,
+Marion-G76 c,72,QLP,2460270.876,-1547,1249,571,
+Marion-G76 c,72,SPOC,2460270.876,-105,878,571,a date that only the shorter year of 68.69 days has
+Marion-G76 c,72,TESS-SPOC,2460270.876,-826,772,571,a date that only the shorter year of 68.69 days has
+Marion-G76 c,72,QLP,2460270.876,-1547,1249,571,a date that only the shorter year of 68.69 days has
+Marion-G77 b,45,QLP,2459530.411,1350,819,657,
+Marion-G77 b,72,QLP,2460285.399,,777,657,no usable light at that time

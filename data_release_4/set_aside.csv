@@ -1,0 +1,18 @@
+star,period_d,dips,why
+EPIC 201542987,9.97,8,Star of Marion-G45. Doubtful in the second check: the light may be lost on a star 5″ away
+EPIC 211496287,56.03,3,1.7σ in our own pixels
+EPIC 211539617,77.07,3,2.2σ in our own pixels
+EPIC 211539998,36.29,6,"Score of 7.1 in the search, where the limit is 8. 5.6σ in our own pixels. Not sent to the second check"
+EPIC 211694226,58.67,4,"Score of 7.3 in the search, where the limit is 8. 5.0σ in our own pixels, where the limit is 6.2σ. Doubtful in the second check. The star has a listed candidate with a year of 1.92 days"
+EPIC 211754117,65.72,3,"4.5σ in our own pixels, where the limit is 6.2σ. See Section 9"
+EPIC 211797214,9.69,8,Star of Marion-72. 3.6σ in our own pixels
+EPIC 211808916,39.85,5,"Score of 7.1 in the search, where the limit is 8. Doubtful in the second check"
+EPIC 211828663,43.37,4,"6.1σ in our own pixels, where the limit is 6.2σ. See Section 9"
+EPIC 211880704,two dips,2,Doubtful in the second check: the first dip is a sudden drop that lasts 15 hours
+EPIC 211930819,34.28,3,2.2σ in our own pixels
+EPIC 212013648,54.22,3,"4.7σ in our own pixels, and the first dip is missing there"
+EPIC 212087708,two dips,2,"6.1σ for the weaker dip, below the limit of the search. Turned down in the second check: the second dip is a jump in the light"
+EPIC 212620106,33.61,5,3.1σ in our own pixels
+EPIC 228851078,3.10,16,Star of Marion-110. The year is so close to the 3.27 days of Marion-110 b that two planets could hardly be stable there
+EPIC 246131569,0.42,many,Star of Marion-G61. 2.4σ in our own pixels
+EPIC 246691190,14.75,5,Star of Marion-G51. 3.1σ in our own pixels

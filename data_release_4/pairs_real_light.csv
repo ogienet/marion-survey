@@ -1,0 +1,34 @@
+star,passes_the_limits,pairs_above_5_sigma,time1_bkjd,time2_bkjd,sigma1_everest,sigma2_everest,sigma1_k2sff,sigma2_k2sff,depth1_ppm,depth2_ppm,box1_h,box2_h,radius_earth_search,weaker_dip_sigma_everest,weaker_dip_sigma_k2sff,kind,what_it_is
+EPIC 203969636,no,1,2116.78,2834.9,5.9,6.6,19.2,4.7,1132,1704,2.0,3.0,2.0,5.91,4.7,below,below the limit
+EPIC 204262368,yes,1,2126.77,3239.81,20.2,16.7,13.1,8.7,17699,28264,2.0,2.0,9.0,16.72,8.7,deep,"uneven dips of 1.8 and 2.8%, no clock that fits"
+EPIC 210642322,yes,60,2274.94,3051.65,22.6,25.0,11.3,15.3,99557,119292,2.0,2.0,8.7,22.64,11.33,known,eclipsing stars EPIC 210642322.01
+EPIC 211324599,no,6,2340.75,3445.78,6.3,5.5,9.2,6.8,17393,15029,2.0,2.0,5.9,5.53,6.78,below,eclipsing stars EPIC 211324599.01
+EPIC 211351097,yes,1,2328.82,3442.29,13.9,10.5,12.3,7.9,577,649,4.5,4.5,3.0,10.45,7.86,others,"reported by LaCourse & Jacobs (2018, first dip) and Dholakia et al. (2020, both dips) (Section 8)"
+EPIC 211442297,yes,2,2364.68,3439.18,99.0,22.8,13.8,26.7,9716,12209,3.0,2.0,9.8,22.81,13.82,known,K2-115 b
+EPIC 211489484,yes,1,2359.81,3445.29,12.3,7.1,81.9,36.7,2790,1806,6.5,13.0,2.9,7.11,36.73,known,eclipsing stars EPIC 211489484.01
+EPIC 211509553,yes,8,2359.16,3438.12,16.8,14.7,25.5,37.8,24958,29769,2.0,2.0,9.6,14.73,25.46,known,K2-419 A b
+EPIC 211551160,yes,2,2370.11,3454.42,10.0,9.0,6.6,5.4,1148,1134,2.0,2.0,2.8,8.98,5.42,known,candidate EPIC 211551160.01
+EPIC 211606790,yes,10,2317.09,3285.5,101.7,81.9,64.5,114.6,6432,6315,2.0,2.0,13.2,81.92,64.47,known,candidate EPIC 211606790.01
+EPIC 211680698,yes,2,2378.39,3447.72,14.9,12.3,12.1,5.4,961,1095,3.0,2.0,2.9,12.3,5.38,known,K2-118 b
+EPIC 211711685,yes,1,2312.99,3294.31,15.4,13.3,13.3,19.6,596,662,9.0,9.0,2.5,13.34,13.29,new,"planet with a long year, first dip noted by Kovacs (2020)"
+EPIC 211821192,yes,1,2344.18,3432.73,22.9,17.3,7.0,17.9,926,893,4.5,4.5,3.2,17.34,7.01,others,"reported by LaCourse & Jacobs (2018, first dip) and Dholakia et al. (2020, both dips); also in the ""occulta"" list (Zenodo 24440416) with 37.53 days"
+EPIC 211880704,yes,1,2313.01,3337.77,8.5,12.2,4.4,12.0,395,262,13.0,13.0,1.6,8.47,4.4,new,doubtful in the second check: the first event is a sudden drop that lasts 15 hours
+EPIC 211886472,yes,11,2378.33,3301.38,102.7,85.2,28.1,110.2,4613,3669,2.0,2.0,11.6,85.19,28.06,known,candidate EPIC 211886472.01
+EPIC 211904757,no,1,2318.32,3453.28,8.0,6.5,9.6,6.5,1170,1193,3.0,2.0,1.3,6.48,6.55,below,"Marion-4 c, two of its three dips"
+EPIC 211939692,no,1,2341.0,3448.5,16.6,5.1,18.3,9.8,492,511,6.5,6.5,3.3,5.15,9.78,below,candidate EPIC 211939692
+EPIC 211946007,yes,2,2351.77,3277.73,8.5,8.9,4.6,5.9,27646,17377,2.0,2.0,4.9,8.47,4.59,known,candidate EPIC 211946007.01
+EPIC 211972086,yes,5,2352.03,3440.88,11.0,9.3,23.0,23.1,18379,16752,2.0,2.0,5.9,9.32,23.02,known,candidate EPIC 211972086.01
+EPIC 211978988,yes,2,2356.26,3452.83,14.7,14.8,19.0,17.1,652,598,6.5,6.5,3.0,14.66,17.08,known,K2-341 b
+EPIC 211995398,yes,2,2369.44,3444.55,45.2,33.3,42.0,18.4,23048,21121,4.5,4.5,10.9,33.25,18.38,known,candidate EPIC 211995398.01
+EPIC 212002525,yes,66,2343.63,3435.46,23.4,20.0,11.4,12.3,67046,86247,2.0,2.0,10.1,19.95,11.41,known,eclipsing stars EPIC 212002525
+EPIC 212008913,yes,2,2321.34,3460.19,15.3,18.2,8.5,10.8,36876,49926,2.0,2.0,6.0,15.26,8.51,deep,"unexplained dips of 5 to 7.5%, no clock that fits (Section 9)"
+EPIC 212087708,no,1,3268.37,3449.4,6.1,10.1,4.0,5.6,208,316,6.5,6.5,1.6,6.07,4.0,below,turned down by the second check
+EPIC 212157852,yes,1,2319.67,3422.86,7.3,7.1,8.8,10.5,241,279,4.5,6.5,1.7,7.12,8.85,new,"stands, but other teams had observed the star (Section 8)"
+EPIC 212440430,yes,2,2424.65,3400.18,14.8,10.6,11.8,7.1,1121,1185,2.0,3.0,3.6,10.61,7.1,known,K2-350 c
+EPIC 212499991,no,1,2413.03,3359.39,5.2,5.0,3.7,5.3,487,670,2.0,3.0,2.1,5.03,3.67,below,candidate EPIC 212499991
+EPIC 212563850,yes,1,2459.24,3395.84,11.7,8.7,12.1,7.4,765,675,4.5,4.5,1.8,8.67,7.37,new,"stands, but Hidalgo Soto (2020) lists a second planet of this star without a year, and ProtoJeb21 lists the star in 2021 (Section 8)"
+EPIC 212563954,yes,1,2459.24,3395.84,10.5,7.0,11.7,3.7,746,514,4.5,4.5,1.1,7.01,3.72,new,"the neighbor of EPIC 212563850, whose dips spill over"
+EPIC 212621588,yes,1,2411.29,3371.38,19.8,17.2,14.0,9.6,2537,2388,2.0,2.0,2.0,17.23,9.6,new,Marion-G74 b
+EPIC 212688920,yes,2,2386.91,3392.31,14.5,9.1,69.6,110.0,710,515,13.0,13.0,2.7,9.06,69.63,known,candidate EPIC 212688920.01
+EPIC 212691422,yes,4,2394.88,3409.64,10.1,10.4,8.3,10.8,429,482,9.0,9.0,3.9,10.12,8.34,known,K2-196 b
+EPIC 212812387,yes,1,2461.61,3412.42,50.3,59.5,4.1,8.4,12973,9087,2.0,2.0,5.5,50.26,4.12,deep,spikes of about 1% in EVEREST

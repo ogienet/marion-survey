@@ -52,3 +52,7 @@ data_release,star,period_d,radius_earth,first_reported_by
 3,EPIC 232198949,15.028,3.5,Hidalgo Soto 2020
 3,EPIC 232198949,26.455,3.3,Hidalgo Soto 2020
 3,EPIC 245989879,49.694,2.4,"The star was noticed by the volunteer zoo3hans in the Planet Hunters forum (https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001ie0) in 2017, with 33.56 days. That spacing uses one more dip, which EVEREST does not show"
+4,EPIC 211711685,"196.26 (49%, with TESS 97%) or others",2.6,"Kovács (2020) (https://arxiv.org/abs/2008.10075) noted one more dip of this star in campaign 5, without a date"
+4,EPIC 212157852,91.931,1.7,"ExoFOP (https://exofop.ipac.caltech.edu/tess/target.php?id=175193825) shows a spectrum of November 2018 and sharp images of November 2019, but no result"
+4,EPIC 212563850,"85.1, 78.0, 93.7 or others",1.8,Hidalgo Soto (2020) lists a second planet without a year. ProtoJeb21 had the star on a list in April 2021
+4,EPIC 211351097,"53.02 (16%, with TESS 75%) or others",3.0,"LaCourse & Jacobs (2018), one dip. Dholakia et al. (2020), both dips"
