@@ -93,6 +93,18 @@ K2 points are averages of 30 minutes, which makes short dips look a little shall
 
 `code/` holds the programs as they were run, one folder per paper. They contain paths from the machine they ran on, so they need changes to run elsewhere. The folders that start with `second_check` hold the programs of the separate checker, which wrote its own code and did not know which signals on its lists were false.
 
+## The three surveys
+
+Jason Peyton's three sky surveys are published in the same places: papers on alphaXiv, data [here on GitHub](https://github.com/ogienet), and every find on a wall of [ogiebo.net](https://ogiebo.net).
+
+| Survey | What it looks for | Data | Papers |
+| --- | --- | --- | --- |
+| Ogiebo Survey | Giant planets that circle close to faint stars | [ogiebo-survey](https://github.com/ogienet/ogiebo-survey) | [I to III](https://www.alphaxiv.org/abs/2612.ogiebo-survey-55-giant-planet-candidates), [IV](https://www.alphaxiv.org/abs/2612.ogiebo-survey-iv-26-giant-planet-candidates) |
+| Marion Survey | Small, rocky planets, best of all with mild light | [marion-survey](https://github.com/ogienet/marion-survey) | [I](https://www.alphaxiv.org/abs/2612.marion-survey-rocky-planet-candidates), [II](https://www.alphaxiv.org/abs/2612.marion-survey-ii-orange-and-sun-like-stars-k2), [III](https://www.alphaxiv.org/abs/2612.marion-survey-iii-faint-planets-long-years-k2), [IV](https://www.alphaxiv.org/abs/2612.marion-survey-iv-planets-long-years-k2-revisited) |
+| Peyton Survey | Oddities: stars, galaxies, radio light and spacecraft pictures that fit no pattern | [peyton-survey](https://github.com/ogienet/peyton-survey) | [I](https://www.alphaxiv.org/abs/2612.peyton-survey-unseen-lens-dusty-star-oddities), [II](https://www.alphaxiv.org/abs/2612.peyton-survey-2-euclid-ring-galaxies), [III](https://www.alphaxiv.org/abs/2612.peyton-survey-3-ugc-3911-lobes-silk-nebula), [IV](https://www.alphaxiv.org/abs/2612.peyton-survey-4-euclid-bent-galaxies) |
+
+**To cite a find,** give its number and the paper that lists it. `CITATION.cff` has the details, and GitHub shows them under "Cite this repository".
+
 ## Sources
 
 K2, Kepler and TESS (MAST), EVEREST and K2SFF light curves (MAST), Gaia DR3 and DR4 (ESA archive), 2MASS and ZTF (IRSA), NASA Exoplanet Archive, ExoFOP, Planet Hunters Talk, SIMBAD.
