@@ -9,7 +9,7 @@
 
 ## What to know first
 
-1. These are **candidates**. No mass has been measured with a telescope, and no astronomer has reviewed the work yet.
+1. These are **candidates**. No mass has been measured with a telescope, and no professional astronomer has reviewed the work yet.
 2. The best one is **Marion-4 c**: 1.41 Earth radii, a year of 75.67 days and 29% of Earth's light, around a red dwarf 259 light-years away. It lies in the outer part of the habitable zone. A second way to work out the light of its star gives 23%, close to the outer edge. Its year rests on three transits, and the telescope moved during the third one.
 3. Three candidates have radii of 1.6 Earth radii or less and may be solid rock (Marion-4 c, 83 c and 133 b). The other five, on the G list, are larger and probably wrapped in gas.
 4. **The year of Marion-G74 b is open.** It rests on two transits, 960.09 days apart. The 53.34 days in the tables are the shortest of 18 possible years. `years_that_remain.csv` lists them with their weights. Marion-G76 c could have twice the year that we give.

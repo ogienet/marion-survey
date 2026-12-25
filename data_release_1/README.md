@@ -9,7 +9,7 @@
 
 ## What to know first
 
-1. These are **candidates**. No mass has been measured with a telescope, and no astronomer has reviewed the work yet.
+1. These are **candidates**. No mass has been measured with a telescope, and no professional astronomer has reviewed the work yet.
 2. Our guess is that noise accounts for about one in ten, mostly among those with thin evidence. By our odds, pairs of eclipsing stars add about two more, and about one planet in ten may circle an unseen companion of its star and be larger than listed.
 3. **Added with Data Release 3:** a later noise test showed that 5σ in the raw K2 pixels is not a safe limit for red dwarfs. We now ask for 6.2σ. Eleven K2 candidates of this release lie below that and are the first to doubt: Marion-46 b, 49 b, 59 b, 67 b, 68 c, 69 c, 73 b, 76 b, G29 c, G33 b and G41 b.
 4. The main list, Marion-1 to Marion-77, holds 84 candidates. 63 of them have radii of 1.6 Earth radii or less, so they may be solid rock. For one of these, Marion-62 b, the radius is the middle of a wide range, because the planet only grazes its star. The list Marion-G1 to Marion-G41 holds 42 candidates that are probably too large for that.

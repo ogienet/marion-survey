@@ -9,7 +9,7 @@
 
 ## What to know first
 
-1. These are **candidates**. No mass has been measured with a telescope, and no astronomer has reviewed the work yet.
+1. These are **candidates**. No mass has been measured with a telescope, and no professional astronomer has reviewed the work yet.
 2. A few of them are probably noise, mostly among those with thin evidence. The odds in the tables say how likely a pair of stars or an unseen companion is. They do not include noise.
 3. **Added with Data Release 3:** we now ask for 6.2σ in the raw pixels instead of 5σ. Two candidates of this release lie below that and are the first to doubt: Marion-97 b and Marion-G61 b.
 4. The main list, Marion-78 to Marion-116, holds 44 candidates. 37 of them have radii of 1.6 Earth radii or less, so they may be solid rock. Two more, Marion-98 b and Marion-112 b, measure about 1.5, but they only graze their stars, so that is the middle of a wide range. The list Marion-G42 to Marion-G62 holds 22 candidates around stars where we found only larger ones.

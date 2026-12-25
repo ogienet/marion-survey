@@ -7,7 +7,7 @@ This repository goes with four papers, posted on alphaXiv on December 24, 2026:
 3. [The Marion Survey III: faint planets of red dwarfs and planets with long years in the light of K2](https://www.alphaxiv.org/abs/2612.marion-survey-iii-faint-planets-long-years-k2)
 4. [The Marion Survey IV: planets with long years around stars that K2 watched more than once](https://www.alphaxiv.org/abs/2612.marion-survey-iv-planets-long-years-k2-revisited)
 
-**These are candidates, not confirmed planets.** No mass has been measured with a telescope, and no astronomer has reviewed the work yet. By our own estimate about one in ten is noise. Pairs of stars that eclipse each other explain a few more, and about one planet in ten may circle an unseen companion of its star and be larger than listed.
+**These are candidates, not confirmed planets.** No mass has been measured with a telescope, and no professional astronomer has reviewed the work yet. By our own estimate about one in ten is noise. Pairs of stars that eclipse each other explain a few more, and about one planet in ten may circle an unseen companion of its star and be larger than listed.
 
 **We think that 223 of the 227 are new.** ProtoJeb21, a volunteer, probably saw the other four first: Marion-10 c, 84 b, 84 c and 112 b. The `earlier_hint` column in `candidates.csv` says more. Signals that others had clearly reported before us are not among the 227. They are in `reported_first_by_others.csv`, with credit and links.
 

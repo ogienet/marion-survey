@@ -9,7 +9,7 @@
 
 ## What to know first
 
-1. These are **candidates**. No mass has been measured with a telescope, and no astronomer has reviewed the work yet.
+1. These are **candidates**. No mass has been measured with a telescope, and no professional astronomer has reviewed the work yet.
 2. The main list, Marion-117 to Marion-132, holds 16 candidates. 15 of them have radii of 1.6 Earth radii or less, so they may be solid rock. The list Marion-G63 to Marion-G73 holds 11 larger ones, which are probably wrapped in gas.
 3. **Six candidates rest on only two transits** (Marion-G63 to Marion-G68). Their years are right only if one planet makes both dips.
 4. We expect about one of the 21 faint red dwarf signals on the lists to be noise. The limit of 6.2σ was set after we had measured the signals, so it could be a few more. The odds in the tables do not include noise.
