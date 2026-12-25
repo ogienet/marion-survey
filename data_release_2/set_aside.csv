@@ -1,0 +1,32 @@
+star,period_d,radius_earth,why
+EPIC 205483055,4.256,1.5,Doubtful in the second check
+EPIC 205967062,2.148,0.8,Too weak in the raw pixels
+EPIC 211158189,9.865,1.7,Doubtful in the second check
+EPIC 211671694,0.408,0.8,Too weak in the raw pixels
+EPIC 211879192,0.435,0.6,Too weak in the raw pixels
+EPIC 211958456,35.007,2.2,Too weak in the raw pixels
+EPIC 212007527,0.755,1.0,Too weak in the raw pixels
+EPIC 212065078,1.629,0.6,A shallower dip half a period away; the true period may be 0.81 days
+EPIC 212152087,0.613,7.0,A second dip half a period away: a pair of stars
+EPIC 212343667,13.833,2.9,The light is lost on a brighter star 3.9″ away
+EPIC 212810680,0.740,0.8,Too weak in the raw pixels
+EPIC 212881943,6.854,1.1,Too weak in our own pixels
+EPIC 213932923,0.409,0.8,Too weak in the raw pixels
+EPIC 220479940,0.662,0.9,Too weak in the raw pixels
+EPIC 227588204,15.845,1.8,Turned down by the second check
+EPIC 228766372,8.643,1.3,Too weak in the raw pixels
+EPIC 228886750,11.551,1.9,Too weak in the raw pixels
+EPIC 229005363,1.543,2.7,"Probably a pair of stars (a brightness wave has the same period, and Gaia sees an unresolved double)"
+EPIC 231180423,0.496,0.7,Too weak in the raw pixels
+EPIC 232175483,9.065,1.8,Too weak in the raw pixels
+EPIC 236235077,0.651,1.0,Too weak in the raw pixels
+EPIC 246087929,0.629,0.9,Too weak in the raw pixels
+EPIC 246131569,0.425,,The light is lost off the star
+EPIC 246401789,0.482,1.1,Too weak in the raw pixels
+EPIC 247047370,33.644,1.6,Eight times the year of a known planet of 4.21 days
+EPIC 247314223,0.573,1.1,"The dimming lasts 5 of 13.7 hours, too long for a planet"
+EPIC 247422570,16.384,2.9,Too weak in the raw pixels
+EPIC 248526107,0.488,1.1,Too weak in the raw pixels
+EPIC 248604454,4.141,1.1,"Noticed by the second check, but weak in the EVEREST light (3.6σ)"
+EPIC 249697701,1.197,0.6,"A shallower dip half a period away, and the dip lasts too long"
+EPIC 249811063,2.132,1.0,Too weak in the raw pixels

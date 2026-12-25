@@ -1,0 +1,4 @@
+import sys; sys.path.insert(0,'/home/claude/marion/k2/code'); import post,pandas as pd,numpy as np
+pd.set_option('display.width',260); pd.set_option('display.max_columns',50); pd.set_option('display.max_colwidth',90); pd.set_option('display.max_rows',200)
+s=pd.read_parquet(post.W+'sample_k2.parquet').set_index('epic'); I,q=post.load('real'); print('stars',len(I),'signals',len(q),'median snr15',I.snr15.median(), 'Kp',s.Kp.reindex(I.epic).median()); q=post.enrich(q,s); a,b=post.grade(q); q['g']=np.where(b,2,np.where(a,1,0)); print('graded',q.g.value_counts().to_dict())
+q=post.mark_known(q[q.S>6.5],s); q['nsh']=post.shared(q); c=['epic','camps','Kp','R','P','T0','dur','S','sc','ntr','npos','chi','oS','dratio','Rp','S_e','g','nsh','known','star_has']; print(q.sort_values('sc',ascending=False)[c].head(60).round(3).to_string(index=False))

@@ -1,0 +1,9 @@
+"""verdicts_d.csv from the saved measurements of list D, same columns as verdicts_two.csv"""
+from twod import *
+VT=json.load(open(B+'out/verdict_d_text.json')); SH=pickle.load(open(B+'out/sharebd.pkl','rb')); rows=[]; r0=lambda x:'' if not np.isfinite(x) else int(round(x*1e6)); r1=lambda x,n=1:'' if not np.isfinite(x) else round(float(x),n)
+for r in TW:
+    no=int(r['no']); R=pickle.load(open(f'{B}out/two{no}.pkl','rb')); m=R['m']['PLD']; s=R['m']['K2SFF']; ts=TIMES[no]; T=VT[str(no)]; th=[]
+    for i,t in enumerate(R['thr']): th.append(f"dip {i+1}: "+(', '.join(f"firing {abs(x):.1f} h {'before' if x<0 else 'after'} the centre" for x in t['rel']) if t['rel'] else 'no firing inside'))
+    th='; '.join(th)+'; depth without the points next to firings '+' and '.join(f"{a*1e6:.0f}+-{b*1e6:.0f}" for a,b in R['nothr']['PLD']); oth='; '.join(f"dip {i+1}: {sum(1 for x in v if x[1]>=3)} of {len(v)} other stars" for i,v in enumerate(SH[no])); L=[b[1] for b in R['dips']]
+    rows.append(dict(no=no,epic=int(r['epic']),spacing_d=round(ts[1]-ts[0],4),depth1_ppm=r0(m[0][0]),err1=r0(m[0][1]),sigma1=r1(m[0][2]),depth2_ppm=r0(m[1][0]),err2=r0(m[1][1]),sigma2=r1(m[1][2]),depth3_ppm='',err3='',sigma3='',len1_h=r1(L[0]),len2_h=r1(L[1]),sff_sigma1=r1(s[0][2]),sff_sigma2=r1(s[1][2]),joint_sigma=r1(R['joint']['PLD'][1]),as_strong_dips_elsewhere=T['dips'],as_strong_brightenings=T['bright'],offset_arcsec=r1(T['offset'][0]),offset_err=r1(max(.1,T['offset'][1])),thruster=th,other_stars=oth,shorter_period=T['shorter'],verdict=T['v'],reason=T['why']))
+d=pd.DataFrame(rows); d.to_csv(B+'verdicts_d.csv.part',index=False,quoting=csv.QUOTE_NONNUMERIC); os.replace(B+'verdicts_d.csv.part',B+'verdicts_d.csv'); pd.set_option('display.width',260); pd.set_option('display.max_columns',30); print(d.drop(columns=['thruster','other_stars','shorter_period','reason']).to_string(index=False)); print(d[['no','thruster','other_stars']].to_string(index=False))

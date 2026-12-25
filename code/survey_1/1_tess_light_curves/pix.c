@@ -1,0 +1,22 @@
+// Marion Survey: one star in one sector, from raw image-cube bytes to a clean light curve
+#include "mlib.c"
+#include <stdint.h>
+static __thread float*GB=0; static __thread int GN=0;
+static float quick(const float*y,const unsigned char*ok,int n,float dt){ static __thread float t[MAXN]; int hw=(int)lround(0.045/dt); if(hw<2)hw=2; int k=0; for(int i=0;i<n;i++){ if(!ok[i])continue; float a[64]; int c=0; for(int j=i-hw;j<=i+hw;j++) if(j>=0&&j<n&&ok[j])a[c++]=y[j]; if(c<3)continue; t[k++]=fabsf(y[i]-kth(a,c,c/2)); } return k>50?1.4826f*kth(t,k,k/2):1e9f; }
+// raw[r]: ncol*nt pairs (flux,error) of big-endian floats, pixel after pixel. bin[i]: time step of frame i or -1. pr: share of the star's light in each pixel
+int starsec(int nrow,int ncol,int nt,const unsigned char**raw,const int*bin,int n,int need,float cx,float cy,const float*pr,float F0,float dt,float kmin,float*res,float*sig,float*info){
+  if(n>MAXN)return -1; int np=nrow*ncol; if(np*n>GN){ free(GB); GN=np*n+4096; GB=malloc((size_t)GN*4); }
+  static __thread float y[MAXN],bg[MAXN],b2[MAXN],t1[MAXN],t2[MAXN],best[MAXN],w[MAXN]; static __thread unsigned char ok[MAXN]; static __thread int cnt[MAXN]; memset(cnt,0,n*sizeof(int)); for(int i=0;i<nt;i++) if(bin[i]>=0)cnt[bin[i]]++;
+  for(int j=0;j<n;j++) ok[j]=cnt[j]>=need;
+  for(int r=0;r<nrow;r++) for(int c=0;c<ncol;c++){ float*g=GB+(size_t)(r*ncol+c)*n; memset(g,0,n*sizeof(float)); const unsigned char*p=raw[r]+(size_t)c*nt*8; for(int i=0;i<nt;i++){ int b=bin[i]; if(b<0)continue; uint32_t u; memcpy(&u,p+8*(size_t)i,4); u=__builtin_bswap32(u); if((u&0x7f800000u)==0x7f800000u){ ok[b]=0; continue; } float f; memcpy(&f,&u,4); g[b]+=f; } for(int j=0;j<n;j++) if(cnt[j]>1) g[j]/=cnt[j]; }
+  int ng=0; for(int j=0;j<n;j++)ng+=ok[j]; if(ng<150)return -2;
+  float med[256],rr[256]; for(int q=0;q<np;q++){ int k=0; const float*g=GB+(size_t)q*n; for(int j=0;j<n;j++) if(ok[j])t1[k++]=g[j]; med[q]=kth(t1,k,k/2); float dx=q%ncol-cx,dy=q/ncol-cy; rr[q]=sqrtf(dx*dx+dy*dy); }
+  int ring[256],nr=0; for(int q=0;q<np;q++) if(rr[q]>3.0f) ring[nr++]=q; for(int a=1;a<nr;a++){ int v=ring[a],b=a-1; while(b>=0&&med[ring[b]]>med[v]){ring[b+1]=ring[b];b--;} ring[b+1]=v; } int nl=(int)(.6*nr); if(nl<9)nl=9; if(nl>nr)nl=nr; if(nl<5)return -3;
+  for(int j=0;j<n;j++){ if(!ok[j]){bg[j]=0;continue;} float a[256]; for(int k=0;k<nl;k++)a[k]=GB[(size_t)ring[k]*n+j]; float hi=kth(a,nl,nl/2); if(nl%2==0){ float lo=a[0]; for(int k=1;k<nl/2;k++) if(a[k]>lo)lo=a[k]; hi=.5f*(hi+lo); } bg[j]=hi; }
+  { int k=0; for(int j=0;j<n;j++){ float s=0,s2=0;int c=0; for(int q=j-3;q<=j+3;q++) if(q>=0&&q<n&&ok[q]){s+=bg[q];c++;} float m=c?s/c:0; for(int q=j-3;q<=j+3;q++) if(q>=0&&q<n&&ok[q]){float d=bg[q]-m;s2+=d*d;} t1[j]=m; t2[j]=c?sqrtf(s2/c):0; if(ok[j]) b2[k++]=bg[j]-m; } static __thread float t3[MAXN]; memcpy(t3,b2,k*sizeof(float)); float md=kth(t3,k,k/2); for(int i=0;i<k;i++)t3[i]=fabsf(b2[i]-md); float s=1.4826f*kth(t3,k,k/2); for(int j=0;j<n;j++) if(ok[j]&&t2[j]<=2.2f*s) bg[j]=t1[j]; }
+  static const float RAD[3]={1.1f,1.6f,2.2f}; float bq=1e30f,bm=0,bd=1,bR=0; int have=0;
+  for(int a=0;a<3;a++){ int ap[256],na=0; float share=0; for(int q=0;q<np;q++) if(rr[q]<=RAD[a]){ap[na++]=q;} if(na<3){na=0; for(int q=0;q<np;q++) if(rr[q]<=1.6f)ap[na++]=q;} for(int k=0;k<na;k++)share+=pr[ap[k]];
+    for(int j=0;j<n;j++)y[j]=-na*bg[j]; for(int k=0;k<na;k++){const float*g=GB+(size_t)ap[k]*n; for(int j=0;j<n;j++)y[j]+=g[j];} int k=0; for(int j=0;j<n;j++) if(ok[j])t1[k++]=y[j]; float m=kth(t1,k,k/2); if(!(m>0))continue; for(int j=0;j<n;j++)y[j]=ok[j]?y[j]/m-1:0; float dil=m/fmaxf(F0*share,1e-9f); if(dil<.8f)dil=.8f; if(dil>200)dil=200; float q=quick(y,ok,n,dt)*dil; if(q<bq){bq=q;bm=m;bd=dil;bR=RAD[a];memcpy(best,y,n*sizeof(float));have=1;} }
+  if(!have)return -4; float inf[6]; int rc=clean(n,best,ok,dt,kmin,0.09f,res,w,inf); if(rc)return -10+rc; for(int j=0;j<n;j++){ sig[j]=w[j]>0?bd/sqrtf(w[j]):0; res[j]*=bd; } info[0]=inf[0]*bd; for(int k=1;k<6;k++)info[k]=inf[k]; info[6]=bR; info[7]=bm; info[8]=bd; return 0; }
+// median and scatter of each time step over many stars. Z: ns rows of N values, |z|>1e8 = missing
+void colstat(int ns,int N,const float*Z,int*cnt,float*med,float*mad){ float*a=malloc(ns*4),*b=malloc(ns*4); for(int j=0;j<N;j++){ int k=0; for(int i=0;i<ns;i++){ float v=Z[(size_t)i*N+j]; if(fabsf(v)<1e8f)a[k++]=v; } cnt[j]=k; if(!k){med[j]=0;mad[j]=0;continue;} for(int i=0;i<k;i++)b[i]=fabsf(a[i]); med[j]=kth(a,k,k/2); mad[j]=1.4826f*kth(b,k,k/2); } free(a);free(b); }

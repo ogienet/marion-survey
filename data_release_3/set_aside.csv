@@ -1,0 +1,13 @@
+star,period_d,radius_earth,why
+EPIC 201097965,25.37,2.2,"Doubtful in the second check, and only 3.7σ in our own pixels"
+EPIC 201629650,38.13,–,K2-13. The star shows many dips as strong as these two. Turned down by the second check
+EPIC 202067585,13.85,1.3,Doubtful in the second check. See Section 6
+EPIC 212365619,12.60,1.7,"6.0σ in our own pixels, just below the limit. See Section 6"
+EPIC 219322196,6.00,–,The light is lost off the star
+EPIC 220361443,0.90,–,The light is lost on a companion 2.3″ away
+EPIC 220535987,57.44,–,"Two jumps in the light, one of them after a cosmic-ray hit"
+EPIC 228961884,4.87,–,Two dips of 7% from a listed pair of eclipsing stars
+EPIC 229037753,25.30,2.9,Doubtful in the second check
+EPIC 234541521,41.36,–,"Two stars that eclipse each other, as Wurmser (https://doi.org/10.5281/zenodo.25239103) also noted. A dip of 10.5% lies between the two"
+EPIC 247192465,1.90,0.9,"5.2σ in our own pixels, below the limit"
+EPIC 247832255,21.47,1.8,"5.8σ in our own pixels, below the limit. See Section 6"

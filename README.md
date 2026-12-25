@@ -1,2 +1,97 @@
-# marion-survey
-Data releases of the Marion Survey: small planet candidates, some in habitable zones, in K2, TESS and Kepler data
+# The Marion Survey: 219 planet candidates in K2, TESS and Kepler data
+
+This repository goes with three papers, posted on alphaXiv on December 24, 2026:
+
+1. [The Marion Survey: rocky planet candidates around red dwarfs](https://www.alphaxiv.org/abs/2612.marion-survey-rocky-planet-candidates)
+2. [The Marion Survey II: planet candidates around orange and sun-like stars watched by K2](https://www.alphaxiv.org/abs/2612.marion-survey-ii-orange-and-sun-like-stars-k2)
+3. [The Marion Survey III: faint planets of red dwarfs and planets with long years in the light of K2](https://www.alphaxiv.org/abs/2612.marion-survey-iii-faint-planets-long-years-k2)
+
+**These are candidates, not confirmed planets.** No mass has been measured with a telescope, and no astronomer has reviewed the work yet. By our own estimate about one in ten is noise. Pairs of stars that eclipse each other explain a few more, and about one planet in ten may circle an unseen companion of its star and be larger than listed.
+
+**We think that 215 of the 219 are new.** ProtoJeb21, a volunteer, probably saw the other four first: Marion-10 c, 84 b, 84 c and 112 b. The `earlier_hint` column in `candidates.csv` says more. Signals that others had clearly reported before us are not among the 219. They are in `reported_first_by_others.csv`, with credit and links.
+
+**Who did what.** Jason Peyton started the Marion Survey, asked for the search and set its goals. Claude, an AI model made by Anthropic (Claude Opus 5.6), designed and ran the search, wrote the code, made the figures and wrote the texts. If you find a mistake, or a signal that somebody reported before us, please write to Jason Peyton, ogiebo@gmail.com (ORCID [0009-0000-3123-2144](https://orcid.org/0009-0000-3123-2144)). We will credit whoever was first.
+
+## Start here
+
+- `candidates.csv` has one row per candidate, with position, period, transit time, sizes, test results and planet odds.
+- `light_curves/` has the measured brightness of each star, one file per star.
+- The `evidence` column says how much to trust a candidate. 46 are strong, 80 are fair and 93 are thin. The 13 with `weak_in_own_pixels` = yes are the first to doubt.
+
+## Two lists
+
+- **Main list, Marion-1 to Marion-132:** 144 candidates around 128 stars. 117 of them have radii of 1.6 Earth radii or less, so they may be solid rock.
+- **G list, Marion-G1 to Marion-G73:** 75 candidates around 72 stars where we found only larger ones. They are probably wrapped in gas.
+
+A number is never changed or used again. Marion-10 b, 11, 50, 52, 75 and G21 are missing because others had listed those signals first.
+
+Eight candidates get about as much light as Earth:
+
+| Name | Star | Radius (Earth = 1) | Year (days) | Light (Earth = 1) | Habitable zone | Distance (light-years) | Evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Marion-3 b | EPIC 212609826 | 1.64 | 17.95 | 0.77 | inside | 221 | strong |
+| Marion-4 b | EPIC 211904757 | 1.29 | 26.67 | 1.16 | warm edge | 259 | strong |
+| Marion-2 d | EPIC 212792259 | 1.46 | 13.85 | 1.37 | warm edge | 407 | fair |
+| Marion-6 c | TIC 118391363 | 1.47 | 25.94 | 1.04 | warm edge | 139 | thin |
+| Marion-44 b | TIC 265349929 | 1.60 | 22.40 | 0.87 | inside | 162 | thin |
+| Marion-G68 b | EPIC 246264910 | 2.24 | 59.73 | 0.78 | inside | 569 | fair |
+| Marion-G1 b | TIC 421939803 | 2.38 | 22.26 | 0.78 | inside | 165 | thin |
+| Marion-G73 b | EPIC 212297550 | 2.38 | 21.48 | 1.01 | warm edge | 402 | thin |
+
+## Releases
+
+| Release | Date | Stars searched | Candidates |
+| --- | --- | --- | --- |
+| Data Release 1 | December 24, 2026 | Red dwarfs in TESS, K2 and Kepler data | 126: Marion-1 to Marion-77 and Marion-G1 to Marion-G41 |
+| Data Release 2 | December 24, 2026 | Orange and sun-like stars in K2 data, more red dwarfs in TESS data | 66: Marion-78 to Marion-116 and Marion-G42 to Marion-G62 |
+| Data Release 3 | December 24, 2026 | Faint signals of red dwarfs and planets with long years, in K2 data | 27: Marion-117 to Marion-132 and Marion-G63 to Marion-G73 |
+
+Later parts of the survey will be added here as new data releases. Published files are not changed without a note in the next section.
+
+## Corrections since the papers were posted
+
+- **Four candidates that were probably seen before.** ProtoJeb21 listed the stars of Marion-10, 84 and 112 in [a forum post of April 2021](https://forum.kerbalspaceprogram.com/topic/201407-wip-kopernicus-1122-citizen-science-planet-pack/), with the number and kind of their planets but without periods. The descriptions fit Marion-10 c, 84 b, 84 c and 112 b. We learned of the list after the papers were out.
+- **EPIC 248527709, 0.903 days.** zoo3hans posted this signal on Planet Hunters on December 9, 2017, before the thesis of Hidalgo Soto (2020), which paper II names. The tables here have it right.
+- **The star of Marion-34.** Its other signal, at 12.53 days, was found by the exofinder project of colindm. Doos (2026), whom paper I names, checked it again.
+- **Radii of grazing planets.** The papers call the radii of 17 candidates that only graze their stars lower limits. They are the middle of a wide range. Such a planet could be much larger, and also somewhat smaller. The error columns give the range.
+- **Marion-96 b.** The abstract of paper II says that every signal shows in two published versions of the light. This one does not. It reaches 2.1σ in EVEREST and 1.8σ in K2SFF, and rests on the raw pixels.
+
+## Files for the whole survey
+
+- `candidates.csv`: all 219 candidates. `list` is main or larger, and `data_release` says which part of the survey found it. The readme files in the `data_release` folders explain each column. `light_curve` names the star's file.
+- `reported_first_by_others.csv`: signals that we found on our own but that others had reported before.
+- `signals_set_aside.csv`: signals that failed one of our tests and may still be planets.
+- `papers/`: the three papers as PDF files.
+- `figures/`: the figures of the papers. The name starts with the number of the paper.
+
+## Data releases
+
+`data_release_1/`, `data_release_2/` and `data_release_3/` hold the tables behind each paper: every single dip that we measured, the second checks, the tests with fake planets and with noise, and the next transits in 2027. Each folder has its own `README.md` that lists the files and columns.
+
+## Light curves
+
+`light_curves/` has one table per star. The files are packed with gzip, and pandas opens them as they are: `pandas.read_csv("light_curves/Marion-04_EPIC_211904757.csv.gz")`. Three files that start with `other_` are stars that paper III describes but that are not on our lists.
+
+| Column | Stars | Meaning |
+| --- | --- | --- |
+| `time_bjd` | K2, Kepler | time, BJD in the TDB scale |
+| `time_btjd` | TESS | time, BJD in the TDB scale minus 2,457,000 |
+| `flux`, `error` or `flux_err` | all | our own light curve, divided by the slow changes of the star, so that 1 is normal |
+| `flux_everest`, `error_everest` | K2 | the published EVEREST light curve (Luger et al. 2018), cleaned in the same way |
+| `flux_k2sff`, `error_k2sff` | K2, two stars | the published K2SFF light curve (Vanderburg & Johnson 2014), cleaned in the same way |
+| `campaign`, `quarter`, `sector` | K2, Kepler, TESS | when the star was watched |
+| `exposure_min` | TESS | length of one point in minutes |
+
+K2 points are averages of 30 minutes, which makes short dips look a little shallower and longer. For K2-116 (EPIC 206119924) use `flux_everest`, because the image of this bright star overflows and our own light loses most of its dips.
+
+## Code
+
+`code/` holds the programs as they were run, one folder per paper. They contain paths from the machine they ran on, so they need changes to run elsewhere. The folders that start with `second_check` hold the programs of the separate checker, which wrote its own code and did not know which signals on its lists were false.
+
+## Sources
+
+K2, Kepler and TESS (MAST), EVEREST and K2SFF light curves (MAST), Gaia DR3 and DR4 (ESA archive), 2MASS and ZTF (IRSA), NASA Exoplanet Archive, ExoFOP, Planet Hunters Talk, SIMBAD.
+
+## License
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) for the data, figures, texts and code. You may use and share them if you credit the Marion Survey (Jason Peyton) and link to the paper. The code may also be used under the MIT License (`code/LICENSE`). The measurements come from public archives, which ask for their own credit: NASA K2, Kepler and TESS through MAST, and ESA Gaia.

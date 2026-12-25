@@ -1,0 +1,4 @@
+from twod import *
+from spec1 import star,tmax
+for no,P,T,d,lab in ((901,15.3875,4.6,415e-6,'true clock'),(901,61.54,4.6,415e-6,'listed spacing'),(902,33.829,5.4,463e-6,'both stars together'),(902,33.829,5.4,463e-6/.583,'on the brighter star A, light of B taken off'),(903,41.362,7.0,3400e-6,'listed dips'),(903,41.362,6.4,.1045,'the deep eclipse'),(904,44.945,4.9,150e-6,'')):
+    e,cl=EP[no]; s=star(e,cl[0]); over=s['over']; Rst=s['R1']*10**(0.2*over); M=s['M'] if over<1.2 else 1.1; aR=4.2083*(M*P**2)**(1/3)/Rst; tm=P*24/np.pi*np.arcsin(min(1,1.03/aR)); print(f"#{no} {lab}: G {s['G']:.2f} BP-RP {s['col']:.2f} M_G {s['MG']:.2f} ({over:+.2f} above the dwarf line) ruwe {s['ruwe']:.2f} R {Rst:.2f} M {M:.2f}; P {P:.2f}: longest central transit {tm:.1f} h, measured {T} h; size of the body {109.1*Rst*np.sqrt(d):.1f} Earth radii = {Rst*np.sqrt(d):.2f} suns")

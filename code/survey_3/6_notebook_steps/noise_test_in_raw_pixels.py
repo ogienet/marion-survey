@@ -1,0 +1,6 @@
+# one step of the work on Data Release 3, as it was run in a notebook; it uses names that earlier steps had set
+E12=pd.concat([M1,G1,M2_,G2_],ignore_index=True); E12=E12[E12.tel=='K2'].drop_duplicates('name'); print(len(E12),E12.id.nunique(),'below 6.2:',int((E12.own<6.2).sum())); print(E12[E12.own<6.2][['name','star','P','own','second','ind','strength','sc','dips','camps']].sort_values('own').to_string())
+UP=pd.concat([pd.read_csv(f'/home/claude/marion/{b}/out/vet_auto2.csv').assign(b=b) for b in ('k2x','k2y','k2z')],ignore_index=True); UP['s']=-UP.own_S; UP['nd']=UP.dips.str.split('/').str[1].astype(int); print(UP[UP.s>=5].sort_values('s',ascending=False)[['b','epic','P','score','camps','nd','s','Kp','R']].to_string())
+print('few dips among all:',(UP.nd<=6).sum(),'of',len(UP),'; among those that reach 5:',(UP[UP.s>=5].nd<=6).sum(),'two campaigns:',UP[UP.s>=5].camps.str.contains('/').sum())
+VS_=pd.read_csv('/home/claude/marion/k2s/out/vet_auto2.csv'); q=VS_.drop_duplicates(['epic','P']); q62=q[~((q.epic==212365619)&(q.P>10))]; print(len(q),len(q62),'>=5:',int((q62.own_S>=5).sum()),'>=6.2:',int((q62.own_S>=6.2).sum()),'<3:',int((q62.own_S<3).sum()))
+print(q62[q62.own_S>=5][['epic','P','own_S','oe','half','fake']].round(2).to_string())

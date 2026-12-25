@@ -1,0 +1,61 @@
+data_release,star,period_d,radius_earth,why
+1,TIC 319259160,34.9,,"Earth-size and inside the habitable zone, but only 4σ in the second check"
+1,TIC 38462286,22.2,,Only 3.5σ in the second check
+1,TIC 91641193,1.96,,Dips of early and recent years differ in depth
+1,EPIC 205911796,2.201 and 5.13,,Two weak signals
+1,EPIC 211407435,18.73,,"Very clear, but it only grazes its star: a giant planet or a small star"
+1,EPIC 202137680,18.7,,Only two dips
+1,EPIC 215819745,1.54,,"Our two checks disagree on which star of a wide pair dims. Hidalgo Soto (2020) lists this period for the other star, EPIC 215819551."
+1,EPIC 205224877,1.78,,Our two checks disagree on whether the light is lost at the star
+1,EPIC 251580674,11.0,,Our two checks disagree on whether the light is lost at the star
+1,EPIC 246766097,5.12,,Below 5σ in our own pixel measurement
+1,EPIC 211409450,3.62,,Weak in the second of two campaigns
+1,EPIC 201659208,1.96,,Doubtful in the second check
+1,EPIC 248853129,3.01,,"The star has a companion 2.4 arcseconds away, and either could dim"
+1,EPIC 235125598,25.6,,A weaker dip may sit half way between the dips
+1,EPIC 211999750,0.57,,Odd and even dips differ
+1,KIC 8702130,4.75,,Five dips in a single quarter
+1,"KIC 5608021, 6790075, 7532381 and 8909853","131, 124, 92.2 and 40.0",,"In habitable zones, but too close to the noise (S near 7.1)"
+2,EPIC 205483055,4.256,1.5,Doubtful in the second check
+2,EPIC 205967062,2.148,0.8,Too weak in the raw pixels
+2,EPIC 211158189,9.865,1.7,Doubtful in the second check
+2,EPIC 211671694,0.408,0.8,Too weak in the raw pixels
+2,EPIC 211879192,0.435,0.6,Too weak in the raw pixels
+2,EPIC 211958456,35.007,2.2,Too weak in the raw pixels
+2,EPIC 212007527,0.755,1.0,Too weak in the raw pixels
+2,EPIC 212065078,1.629,0.6,A shallower dip half a period away; the true period may be 0.81 days
+2,EPIC 212152087,0.613,7.0,A second dip half a period away: a pair of stars
+2,EPIC 212343667,13.833,2.9,The light is lost on a brighter star 3.9″ away
+2,EPIC 212810680,0.740,0.8,Too weak in the raw pixels
+2,EPIC 212881943,6.854,1.1,Too weak in our own pixels
+2,EPIC 213932923,0.409,0.8,Too weak in the raw pixels
+2,EPIC 220479940,0.662,0.9,Too weak in the raw pixels
+2,EPIC 227588204,15.845,1.8,Turned down by the second check
+2,EPIC 228766372,8.643,1.3,Too weak in the raw pixels
+2,EPIC 228886750,11.551,1.9,Too weak in the raw pixels
+2,EPIC 229005363,1.543,2.7,"Probably a pair of stars (a brightness wave has the same period, and Gaia sees an unresolved double)"
+2,EPIC 231180423,0.496,0.7,Too weak in the raw pixels
+2,EPIC 232175483,9.065,1.8,Too weak in the raw pixels
+2,EPIC 236235077,0.651,1.0,Too weak in the raw pixels
+2,EPIC 246087929,0.629,0.9,Too weak in the raw pixels
+2,EPIC 246131569,0.425,,The light is lost off the star
+2,EPIC 246401789,0.482,1.1,Too weak in the raw pixels
+2,EPIC 247047370,33.644,1.6,Eight times the year of a known planet of 4.21 days
+2,EPIC 247314223,0.573,1.1,"The dimming lasts 5 of 13.7 hours, too long for a planet"
+2,EPIC 247422570,16.384,2.9,Too weak in the raw pixels
+2,EPIC 248526107,0.488,1.1,Too weak in the raw pixels
+2,EPIC 248604454,4.141,1.1,"Noticed by the second check, but weak in the EVEREST light (3.6σ)"
+2,EPIC 249697701,1.197,0.6,"A shallower dip half a period away, and the dip lasts too long"
+2,EPIC 249811063,2.132,1.0,Too weak in the raw pixels
+3,EPIC 201097965,25.37,2.2,"Doubtful in the second check, and only 3.7σ in our own pixels"
+3,EPIC 201629650,38.13,–,K2-13. The star shows many dips as strong as these two. Turned down by the second check
+3,EPIC 202067585,13.85,1.3,Doubtful in the second check. See Section 6
+3,EPIC 212365619,12.60,1.7,"6.0σ in our own pixels, just below the limit. See Section 6"
+3,EPIC 219322196,6.00,–,The light is lost off the star
+3,EPIC 220361443,0.90,–,The light is lost on a companion 2.3″ away
+3,EPIC 220535987,57.44,–,"Two jumps in the light, one of them after a cosmic-ray hit"
+3,EPIC 228961884,4.87,–,Two dips of 7% from a listed pair of eclipsing stars
+3,EPIC 229037753,25.30,2.9,Doubtful in the second check
+3,EPIC 234541521,41.36,–,"Two stars that eclipse each other, as Wurmser (https://doi.org/10.5281/zenodo.25239103) also noted. A dip of 10.5% lies between the two"
+3,EPIC 247192465,1.90,0.9,"5.2σ in our own pixels, below the limit"
+3,EPIC 247832255,21.47,1.8,"5.8σ in our own pixels, below the limit. See Section 6"

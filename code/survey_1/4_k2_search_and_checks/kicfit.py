@@ -1,0 +1,6 @@
+import sys,pickle,json,numpy as np,pandas as pd; sys.path.insert(0,'/home/claude/marion/k2c/code'); import fit2
+W='/home/claude/marion/k2c/'; e=9136993; v=[x for x in pickle.load(open('/home/claude/marion/kep/lc/p0_004.pkl','rb')) if x[0]==e][0][1]; R=[]
+for q in v:
+    t0,n=q[1],q[2]; y=np.asarray(q[3],float); s=np.asarray(q[4],float) if len(q)>4 and hasattr(q[4],'__len__') else None; print('quarter piece',q[0],round(t0,2),n,len(y),[type(z).__name__ for z in q[3:]],np.nanstd(y)); t=t0+np.arange(len(y))*0.0204335981; g=(y!=0)&np.isfinite(y); s=np.where(s>0,s,np.nan) if s is not None and len(s)==len(y) else np.full(len(y),1.4826*np.median(np.abs(y[g]))); g&=np.isfinite(s); R.append(pd.DataFrame(dict(time_bjd=t[g]+2454833,flux=1+y[g],error=s[g],campaign=q[0])))
+d=pd.concat(R); d['flux_everest']=np.nan; d['error_everest']=np.nan; P,T0,du=10.07553,684.413,1.96/24; d['phase_d_1']=(d.time_bjd-2454833-T0+P/2)%P-P/2; d.to_csv(W+f'out/top/{e}.csv',index=False); st=dict(R=.431,M=.426,T=3753,eR=.431*.04,eM=.426*.04)
+f,C=fit2.run(e,0,[dict(P=P,T0=T0,dur=du,depth=.0020)],st,'own'); json.dump(f,open(W+f'out/top/{e}_1_own_fit.json','w')); print({k:(np.round(v,5).tolist() if isinstance(v,list) else v) for k,v in f.items() if k in ('T0_bjd','P','k','b','T14_h','Rp','Rp95','graz','p16','p18','rho','jit','npt')})
