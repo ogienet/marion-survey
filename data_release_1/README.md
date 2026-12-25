@@ -4,7 +4,7 @@
 
 - Author: Jason Peyton ([ORCID 0009-0000-3123-2144](https://orcid.org/0009-0000-3123-2144)), Marion Survey, Long Beach, California (ogiebo@gmail.com)
 - Date: December 24, 2026
-- Version: 1.1
+- Version: 1.2
 - License: Creative Commons Attribution 4.0 (CC BY 4.0). Use it for anything, and name the source.
 
 ## What to know first
@@ -12,8 +12,15 @@
 1. These are **candidates**. No mass has been measured with a telescope, and no professional astronomer has reviewed the work yet.
 2. Our guess is that noise accounts for about one in ten, mostly among those with thin evidence. By our odds, pairs of eclipsing stars add about two more, and about one planet in ten may circle an unseen companion of its star and be larger than listed.
 3. **Added with Data Release 3:** a later noise test showed that 5σ in the raw K2 pixels is not a safe limit for red dwarfs. We now ask for 6.2σ. Eleven K2 candidates of this release lie below that and are the first to doubt: Marion-46 b, 49 b, 59 b, 67 b, 68 c, 69 c, 73 b, 76 b, G29 c, G33 b and G41 b.
-4. The main list, Marion-1 to Marion-77, holds 84 candidates. 63 of them have radii of 1.6 Earth radii or less, so they may be solid rock. For one of these, Marion-62 b, the radius is the middle of a wide range, because the planet only grazes its star. The list Marion-G1 to Marion-G41 holds 42 candidates that are probably too large for that.
+4. The main list, Marion-1 to Marion-77, holds 84 candidates. 62 of them have radii of 1.6 Earth radii or less, so they may be solid rock. For one of these, Marion-62 b, the radius is the middle of a wide range, because the planet only grazes its star. The list Marion-G1 to Marion-G41 holds 42 candidates that are probably too large for that.
 5. A number is never changed or used again. Marion-10 b, 11, 50, 52, 75 and G21 are missing because others had listed those signals first. They are in `reported_first_by_others.csv`, with credit.
+
+## Changes in version 1.2
+
+- `marion_candidates.csv`: new depths, sizes and notes for Marion-1 b (1.56 instead of 1.33 Earth radii) and Marion-1 c (1.75 instead of 1.56). A second analysis took off more of the light of a neighbor star. The dips are 0.28% to 0.34% deep for b and 0.32% to 0.45% for c, depending on the method, and the table gives the middle. The odds in the table were worked out with the old depths.
+- `marion_1_forecast_2027.csv` still holds the forecast of version 1 of the paper. Its ranges are too narrow. Version 2 of the paper has the new one.
+- `../papers/`: version 2 of the paper. Its section “Changes in version 2” lists what was corrected.
+- This readme: radii of grazing planets are middle values, not lower limits.
 
 ## Changes in version 1.1
 
@@ -32,7 +39,7 @@ Only this readme changed: the author's ORCID number, and a note on the depths in
 | `second_check.csv` | What the second check found for each signal. Rows with `planted` = yes are false signals that we hid in the later lists as a test. |
 | `tess_look_at_k2_finds.csv` | What TESS shows at the times that the K2 finds of the first round predict |
 | `marion_1_shifts.csv` | How early or late the transits of Marion-1 b and c ran in each TESS sector (Table 8 of the paper) |
-| `marion_1_forecast_2027.csv` | How early or late they should run in 2027 if the two planets pull on each other |
+| `marion_1_forecast_2027.csv` | How early or late they should run in 2027 if the two planets pull on each other: the forecast of version 1 of the paper, with ranges that are too narrow |
 | `reported_first_by_others.csv` | Signals that we found too but that others had reported before, with links |
 | `open_signals.csv` | Signals that failed one of our rules and may still be planets |
 | `../light_curves/` | The light curve of each of the 113 stars, one compressed CSV file per star |
@@ -66,11 +73,11 @@ Only this readme changed: the author's ORCID number, and a note on the depths in
 
 ## How it was made
 
-Jason Peyton started the survey and set its goals. Claude, an AI model made by Anthropic (Claude Opus 5.6), designed and ran the search, wrote the code and drafted the paper. Separate instances of the same model carried out the second checks. All data come from public archives: MAST (TESS, K2, Kepler), the Gaia archive, IRSA (ZTF, 2MASS) and the NASA Exoplanet Archive.
+Jason Peyton, an amateur astronomer, started the survey and set its goals. Claude, an AI model made by Anthropic (Claude Opus 5.6), designed and ran the search, wrote the code and drafted the paper. Separate instances of the same model carried out the second checks. All data come from public archives: MAST (TESS, K2, Kepler), the Gaia archive, IRSA (ZTF, 2MASS) and the NASA Exoplanet Archive.
 
 ## How to cite
 
 - Paper: Peyton, J. 2026, The Marion Survey: rocky planet candidates around red dwarfs, alphaXiv, https://www.alphaxiv.org/abs/2612.marion-survey-rocky-planet-candidates
-- Data: Peyton, J. 2026, Marion Survey, Data Release 1: planet candidates around red dwarfs, version 1.1.
+- Data: Peyton, J. 2026, Marion Survey, Data Release 1: planet candidates around red dwarfs, version 1.2.
 
 If you find that one of these signals was reported before December 24, 2026, please write to ogiebo@gmail.com. We will credit whoever was first.

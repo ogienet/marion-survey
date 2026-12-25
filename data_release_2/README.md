@@ -4,7 +4,7 @@
 
 - Author: Jason Peyton ([ORCID 0009-0000-3123-2144](https://orcid.org/0009-0000-3123-2144)), Marion Survey, Long Beach, California (ogiebo@gmail.com)
 - Date: December 24, 2026
-- Version: 1.1
+- Version: 1.2
 - License: Creative Commons Attribution 4.0 (CC BY 4.0). Use it for anything, and name the source.
 
 ## What to know first
@@ -16,6 +16,15 @@
 5. Numbers go on from Data Release 1 (Marion-1 to Marion-77 and Marion-G1 to Marion-G41). A number is never changed or used again.
 6. The most striking star is K2-116 (Marion-105), 163 light-years away. Three new signals there, next to its known planet, would make four planets smaller than Venus.
 7. 31 more signals that we found stand on none of the usual lists, but others had reported them. They are in `reported_first_by_others.csv`, with credit.
+
+## Changes in version 1.2
+
+- `reported_first_by_others.csv`: zoo3hans posted the signal of EPIC 248527709 at 0.903 days in 2017, before Hidalgo Soto (2020).
+- `marion_candidates_2.csv`: `other_light_sigma` of Marion-96 b is 7.7, not 2.1. One error had come out four times too large.
+- `../papers/`: version 3 of the paper. Its section “Changes in version 3” lists what was corrected.
+- This readme: radii of grazing planets are middle values, not lower limits.
+
+No candidate and no other number in the tables of candidates changed.
 
 ## Changes in version 1.1
 
@@ -71,11 +80,11 @@ No candidate and no number in the tables of candidates changed.
 
 ## How it was made
 
-Jason Peyton started the survey and set its goals. Claude, an AI model made by Anthropic (Claude Opus 5.6), designed and ran the search, wrote the code and drafted the paper. Another instance of the same model carried out the second checks. All data come from public archives: MAST (K2 and TESS), the Gaia archive, IRSA (2MASS) and the NASA Exoplanet Archive.
+Jason Peyton, an amateur astronomer, started the survey and set its goals. Claude, an AI model made by Anthropic (Claude Opus 5.6), designed and ran the search, wrote the code and drafted the paper. Another instance of the same model carried out the second checks. All data come from public archives: MAST (K2 and TESS), the Gaia archive, IRSA (2MASS) and the NASA Exoplanet Archive.
 
 ## How to cite
 
 - Paper: Peyton, J. 2026, The Marion Survey II: planet candidates around orange and sun-like stars watched by K2, alphaXiv, https://www.alphaxiv.org/abs/2612.marion-survey-ii-orange-and-sun-like-stars-k2
-- Data: Peyton, J. 2026, Marion Survey, Data Release 2: planet candidates around orange and sun-like stars, version 1.1.
+- Data: Peyton, J. 2026, Marion Survey, Data Release 2: planet candidates around orange and sun-like stars, version 1.2.
 
 If you find that one of these signals was reported before December 24, 2026, please write to ogiebo@gmail.com. We will credit whoever was first.

@@ -4,18 +4,27 @@
 
 - Author: Jason Peyton ([ORCID 0009-0000-3123-2144](https://orcid.org/0009-0000-3123-2144)), Marion Survey, Long Beach, California (ogiebo@gmail.com)
 - Date: December 24, 2026
-- Version: 1.2
+- Version: 1.3
 - License: Creative Commons Attribution 4.0 (CC BY 4.0). Use it for anything, and name the source.
 
 ## What to know first
 
 1. These are **candidates**. No mass has been measured with a telescope, and no professional astronomer has reviewed the work yet.
 2. The main list, Marion-117 to Marion-132, holds 16 candidates. 15 of them have radii of 1.6 Earth radii or less, so they may be solid rock. The list Marion-G63 to Marion-G73 holds 11 larger ones, which are probably wrapped in gas.
-3. **Six candidates rest on only two transits** (Marion-G63 to Marion-G68). Their years are right only if one planet makes both dips.
+3. **Five candidates rest on only two transits** (Marion-G63 to Marion-G66 and Marion-G68). Their years are right only if one planet makes both dips. Marion-G67 b rests on three, one of them in light from before the telescope pointed steadily.
 4. We expect about one of the 21 faint red dwarf signals on the lists to be noise. The limit of 6.2σ was set after we had measured the signals, so it could be a few more. The odds in the tables do not include noise.
 5. Numbers go on from Data Release 2 (Marion-116 and Marion-G62). A number is never changed or used again.
 6. Four more signals that we found had been reported by others. They are in `reported_first_by_others.csv`, with credit.
 7. **For Data Releases 1 and 2:** the noise test in this release shows that our old limit of 5σ in the raw pixels was too low for red dwarfs. Thirteen K2 candidates of the first two releases lie below the new limit of 6.2σ: Marion-46 b, 49 b, 59 b, 67 b, 68 c, 69 c, 73 b, 76 b, 97 b, and Marion-G29 c, G33 b, G41 b and G61 b. All carry thin evidence already. Doubt these first.
+
+## Changes in version 1.3
+
+- **Marion-G67 b:** a third dip, on March 12, 2014, makes its year 18.670 days instead of 18.653. The candidate tables, `single_dips.csv` and `next_transits_2027.csv` have the new values. The third dip lies in light from before the telescope pointed steadily. `marion_g67_march_2014.csv` holds that light, and `../code/survey_3/7_corrections/third_dip_of_marion_g67b.py` measures it.
+- `../candidates.csv`: the new sizes of Marion-1 b and c (see Data Release 1, version 1.2), and 7.7 instead of 2.1 in `other_light_sigma` of Marion-96 b.
+- `../papers/`: version 3 of the paper. Its section “Changes in version 3” lists what was corrected.
+- This readme: radii of grazing planets are middle values, not lower limits.
+
+No other candidate of this release changed.
 
 ## Changes in version 1.2
 
@@ -43,6 +52,7 @@ No candidate and no number in the other tables changed.
 | `single_dips.csv` | Every single dip that we measured, with its depth and error. For K2 stars the depth is on the scale of `depth_ppm` in the candidate tables, the square of the radius ratio. |
 | `folded_transits.csv` | The points of the transit figure |
 | `second_check.csv`, `second_check_two_dips.csv` | What the second check found for each signal on its lists. The column `planted` marks the false signals and known planets that we had mixed in as a test. |
+| `marion_g67_march_2014.csv` | The light of Marion-G67 from March 12 to 15, 2014, with the third dip: our own, with the motion of the star taken out by its own pixels, and EVEREST |
 | `third_light_version_k2sc.csv` | How each dip shows in K2SC, a version of the light that had played no part in the search |
 | `noise_test.csv` | 78 signals that the search had found in light turned upside down, measured in the raw pixels like real ones |
 | `faint_signals.csv` | The 62 faint signals of red dwarfs, with their strength in the raw pixels. Those that became candidates have a name. |
@@ -82,11 +92,11 @@ No candidate and no number in the other tables changed.
 
 ## How it was made
 
-Jason Peyton started the survey and set its goals. Claude, an AI model made by Anthropic (Claude Opus 5.6), designed and ran the search, wrote the code and drafted the paper. Another instance of the same model carried out the second checks. All data come from public archives: MAST (K2 and TESS), the Gaia archive, IRSA (2MASS) and the NASA Exoplanet Archive.
+Jason Peyton, an amateur astronomer, started the survey and set its goals. Claude, an AI model made by Anthropic (Claude Opus 5.6), designed and ran the search, wrote the code and drafted the paper. Another instance of the same model carried out the second checks. All data come from public archives: MAST (K2 and TESS), the Gaia archive, IRSA (2MASS) and the NASA Exoplanet Archive.
 
 ## How to cite
 
 - Paper: Peyton, J. 2026, The Marion Survey III: faint planets of red dwarfs and planets with long years in the light of K2, alphaXiv, https://www.alphaxiv.org/abs/2612.marion-survey-iii-faint-planets-long-years-k2
-- Data: Peyton, J. 2026, Marion Survey, Data Release 3: faint planets of red dwarfs and planets with long years in the light of K2, version 1.2.
+- Data: Peyton, J. 2026, Marion Survey, Data Release 3: faint planets of red dwarfs and planets with long years in the light of K2, version 1.3.
 
 If you find that one of these signals was reported before December 24, 2026, please write to ogiebo@gmail.com. We will credit whoever was first.

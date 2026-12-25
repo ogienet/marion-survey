@@ -4,7 +4,7 @@
 
 - Author: Jason Peyton ([ORCID 0009-0000-3123-2144](https://orcid.org/0009-0000-3123-2144)), Marion Survey, Long Beach, California (ogiebo@gmail.com)
 - Date: December 24, 2026
-- Version: 1.0
+- Version: 1.1
 - License: Creative Commons Attribution 4.0 (CC BY 4.0). Use it for anything, and name the source.
 
 ## What to know first
@@ -15,7 +15,14 @@
 4. **The year of Marion-G74 b is open.** It rests on two transits, 960.09 days apart. The 53.34 days in the tables are the shortest of 18 possible years. `years_that_remain.csv` lists them with their weights. Marion-G76 c could have twice the year that we give.
 5. Evidence is strong for six candidates and thin for two (Marion-83 c and Marion-G15 c).
 6. Four more planets passed all our checks, but others had seen them or signs of them before. They have no number. `reported_first_by_others.csv` names who was first.
-7. Numbers go on from Data Release 3. A new planet of a star that already has a number takes the next letter. A number is never changed or used again. The next free ones are Marion-134 and Marion-G78.
+7. Numbers go on from Data Release 3. A new candidate at a star that already has a number takes the next letter. A number is never changed or used again. The lists end with Marion-133 and Marion-G77.
+
+## Changes in version 1.1
+
+- `../candidates.csv`: the new sizes of Marion-1 b and c (see Data Release 1, version 1.2), the new year of Marion-G67 b (Data Release 3, version 1.3) and 7.7 instead of 2.1 in `other_light_sigma` of Marion-96 b.
+- `../papers/`: version 2 of the paper. Its section “Changes in version 2” lists what was corrected.
+
+No candidate of this release changed.
 
 ## Files
 
@@ -71,11 +78,11 @@
 
 ## How it was made
 
-Jason Peyton started the survey and set its goals. Claude, an AI model made by Anthropic (Claude Opus 5.6), designed and ran the search, wrote the code and drafted the paper. Another instance of the same model carried out the second checks. All data come from public archives: MAST (K2 and TESS), the Gaia archive, IRSA (2MASS) and the NASA Exoplanet Archive.
+Jason Peyton, an amateur astronomer, started the survey and set its goals. Claude, an AI model made by Anthropic (Claude Opus 5.6), designed and ran the search, wrote the code and drafted the paper. Another instance of the same model carried out the second checks. All data come from public archives: MAST (K2 and TESS), the Gaia archive, IRSA (2MASS) and the NASA Exoplanet Archive.
 
 ## How to cite
 
 - Paper: Peyton, J. 2026, The Marion Survey IV: planets with long years around stars that K2 watched more than once, alphaXiv, https://www.alphaxiv.org/abs/2612.marion-survey-iv-planets-long-years-k2-revisited
-- Data: Peyton, J. 2026, Marion Survey, Data Release 4: planets with long years around stars that K2 watched more than once, version 1.0, https://github.com/ogienet/marion-survey
+- Data: Peyton, J. 2026, Marion Survey, Data Release 4: planets with long years around stars that K2 watched more than once, version 1.1, https://github.com/ogienet/marion-survey
 
 If you find that one of these signals was reported before December 24, 2026, please write to ogiebo@gmail.com. We will credit whoever was first.

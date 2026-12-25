@@ -1,6 +1,6 @@
 # The Marion Survey: 227 planet candidates in K2, TESS and Kepler data
 
-This repository goes with four papers, posted on alphaXiv on December 24, 2026:
+This repository goes with four papers, posted on alphaXiv on December 24, 2026. Each link leads to the newest version, and the older ones stay online:
 
 1. [The Marion Survey: rocky planet candidates around red dwarfs](https://www.alphaxiv.org/abs/2612.marion-survey-rocky-planet-candidates)
 2. [The Marion Survey II: planet candidates around orange and sun-like stars watched by K2](https://www.alphaxiv.org/abs/2612.marion-survey-ii-orange-and-sun-like-stars-k2)
@@ -11,7 +11,7 @@ This repository goes with four papers, posted on alphaXiv on December 24, 2026:
 
 **We think that 223 of the 227 are new.** ProtoJeb21, a volunteer, probably saw the other four first: Marion-10 c, 84 b, 84 c and 112 b. The `earlier_hint` column in `candidates.csv` says more. Signals that others had clearly reported before us are not among the 227. They are in `reported_first_by_others.csv`, with credit and links.
 
-**Who did what.** Jason Peyton started the Marion Survey, asked for the search and set its goals. Claude, an AI model made by Anthropic (Claude Opus 5.6), designed and ran the search, wrote the code, made the figures and wrote the texts. If you find a mistake, or a signal that somebody reported before us, please write to Jason Peyton, ogiebo@gmail.com (ORCID [0009-0000-3123-2144](https://orcid.org/0009-0000-3123-2144)). We will credit whoever was first.
+**Who did what.** Jason Peyton, an amateur astronomer, started the Marion Survey, asked for the search and set its goals. Claude, an AI model made by Anthropic (Claude Opus 5.6), designed and ran the search, wrote the code, made the figures and wrote the texts. If you find a mistake, or a signal that somebody reported before us, please write to Jason Peyton, ogiebo@gmail.com (ORCID [0009-0000-3123-2144](https://orcid.org/0009-0000-3123-2144)). We will credit whoever was first.
 
 ## Start here
 
@@ -21,7 +21,7 @@ This repository goes with four papers, posted on alphaXiv on December 24, 2026:
 
 ## Two lists
 
-- **Main list, Marion-1 to Marion-133:** 147 candidates around 129 stars. 120 of them have radii of 1.6 Earth radii or less, so they may be solid rock.
+- **Main list, Marion-1 to Marion-133:** 147 candidates around 129 stars. 119 of them have radii of 1.6 Earth radii or less, so they may be solid rock.
 - **G list, Marion-G1 to Marion-G77:** 80 candidates around 76 stars where we found only larger ones. They are probably wrapped in gas.
 
 A number is never changed or used again. Marion-10 b, 11, 50, 52, 75 and G21 are missing because others had listed those signals first.
@@ -51,22 +51,30 @@ Eleven candidates get between a quarter and 1.4 times as much light as Earth:
 | Data Release 3 | December 24, 2026 | Faint signals of red dwarfs and planets with long years, in K2 data | 27: Marion-117 to Marion-132 and Marion-G63 to Marion-G73 |
 | Data Release 4 | December 24, 2026 | Stars that K2 watched more than once, all visits together | 8: Marion-4 c, Marion-83 c, Marion-133 b, Marion-G15 c, Marion-G74 b, Marion-G75 b, Marion-G76 c and Marion-G77 b |
 
-Later parts of the survey will be added here as new data releases. Published files are not changed without a note in the next section.
+With these four releases the Marion Survey is complete. The search goes on under a new name, as the Maxwell Survey. Published files here are not changed without a note in the next section.
 
 ## Corrections since the papers were posted
 
+New versions of all four papers, posted on December 24, 2026, have these corrections in them. Each paper lists its changes near the end.
+
+- **Marion-1.** A second analysis took off more of the light of a neighbor star. Marion-1 b now measures 1.56 Earth radii instead of 1.33, and Marion-1 c 1.75 instead of 1.56. The two would weigh about 2.7 and 6.0 Earths. The forecast for 2027 is wider than version 1 of paper I said.
+- **Sizes of the K2 candidates.** The published EVEREST light shows dips that are 10% to 15% shallower than ours. With those depths the planets would be 5% to 8% smaller.
+- **Marion-G67 b.** A third dip, on March 12, 2014, makes its year 18.670 days instead of 18.653.
+- **Light of neighbors.** Around each of ten TESS stars, other stars in the same pixel give about a quarter as much light as the star itself, or more: Marion-9, 12, 33, 34, 35, 42, 51, G9, G13 and G20. The sizes of their planets are less certain than the errors say.
+- **Ages.** Some stars belong to young groups or clusters: Marion-5, 16, 37, 45, 74 and 121. The papers now say so.
+- **Uneven limits.** Papers I and III now say where a limit was not applied to all signals alike.
 - **Four candidates that were probably seen before.** ProtoJeb21 listed the stars of Marion-10, 84 and 112 in [a forum post of April 2021](https://forum.kerbalspaceprogram.com/topic/201407-wip-kopernicus-1122-citizen-science-planet-pack/), with the number and kind of their planets but without periods. The descriptions fit Marion-10 c, 84 b, 84 c and 112 b. We learned of the list after the papers were out.
-- **EPIC 248527709, 0.903 days.** zoo3hans posted this signal on Planet Hunters on December 9, 2017, before the thesis of Hidalgo Soto (2020), which paper II names. The tables here have it right.
-- **The star of Marion-34.** Its other signal, at 12.53 days, was found by the exofinder project of colindm. Doos (2026), whom paper I names, checked it again.
-- **Radii of grazing planets.** The papers call the radii of 17 candidates that only graze their stars lower limits. They are the middle of a wide range. Such a planet could be much larger, and also somewhat smaller. The error columns give the range.
-- **Marion-96 b.** The abstract of paper II says that every signal shows in two published versions of the light. This one does not. It reaches 2.1σ in EVEREST and 1.8σ in K2SFF, and rests on the raw pixels.
+- **EPIC 248527709, 0.903 days.** zoo3hans posted this signal on Planet Hunters on December 9, 2017, before the thesis of Hidalgo Soto (2020), which was the only one that paper II named.
+- **The star of Marion-34.** Its other signal, at 12.53 days, was found by the exofinder project of colindm. Doos (2026), the only one that paper I named, checked it again.
+- **Radii of grazing planets.** The first versions called the radii of 17 candidates that only graze their stars lower limits. They are the middle of a wide range. Such a planet could be much larger, and also somewhat smaller. The error columns give the range.
+- **Marion-96 b.** This page used to say that the signal is weak in both published versions of the light. That was wrong, because the uncertainty of one measurement had come out four times too large. EVEREST shows it at 7.7σ and our own light at 7.0σ. Only K2SFF shows it weakly, at 1.8σ.
 
 ## Files for the whole survey
 
 - `candidates.csv`: all 227 candidates. `list` is main or larger, and `data_release` says which part of the survey found it. The readme files in the `data_release` folders explain each column. `light_curve` names the star's file.
 - `reported_first_by_others.csv`: signals that we found on our own but that others had reported before.
 - `signals_set_aside.csv`: signals that failed one of our tests and may still be planets.
-- `papers/`: the four papers as PDF files.
+- `papers/`: the four papers as PDF files, in their newest versions. `papers/source/` holds their texts in Markdown and the two programs that make the PDFs.
 - `figures/`: the figures of the papers. The name starts with the number of the paper.
 
 ## Data releases
