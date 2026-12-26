@@ -51,7 +51,7 @@ Eleven candidates get between a quarter and 1.4 times as much light as Earth:
 | Data Release 3 | December 24, 2026 | Faint signals of red dwarfs and planets with long years, in K2 data | 27: Marion-117 to Marion-132 and Marion-G63 to Marion-G73 |
 | Data Release 4 | December 24, 2026 | Stars that K2 watched more than once, all visits together | 8: Marion-4 c, Marion-83 c, Marion-133 b, Marion-G15 c, Marion-G74 b, Marion-G75 b, Marion-G76 c and Marion-G77 b |
 
-With these four releases the Marion Survey is complete. The search goes on under a new name, as the Maxwell Survey. Published files here are not changed without a note in the next section.
+With these four releases the Marion Survey is complete. The search goes on under a new name, as the [Maxwell Survey](https://github.com/ogienet/maxwell-survey). [Its first paper](https://www.alphaxiv.org/abs/2612.maxwell-survey-i-small-planets-kepler-orange-dwarfs), with 11 candidates from the first Kepler field, was posted on December 26, 2026. Published files here are not changed without a note in the next section.
 
 ## Corrections since the papers were posted
 
