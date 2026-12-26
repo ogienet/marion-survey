@@ -4,55 +4,55 @@ data_release,star,period_d,radius_earth,first_reported_by
 1,TIC 189017508,5.67,,"Patel, December 2026 (https://doi.org/10.5281/zenodo.25028289)"
 1,TIC 366760231,1.14,,"Park, November 2026 (https://doi.org/10.5281/zenodo.24296306)"
 1,TIC 308267017,0.50 and 6.70,,"Claybrook, November 2026 (https://doi.org/10.5281/zenodo.24733521)"
-1,EPIC 220266255,20.3,,"A. Paliwal, October 2026 (https://github.com/advaitpaliwal/EPIC220266255). We could not open the page, so the period there may differ."
-1,EPIC 247455141,"3.07, 5.46 and 9.36",,"A. Paliwal, October 2026 (https://github.com/advaitpaliwal/EPIC247455141)"
+1,EPIC 220266255,20.3,,"Vidar87, July 2017 (https://www.zooniverse.org/projects/ianc2/exoplanet-explorers/talk/821/320198?comment=663496), and A. Paliwal, October 2026 (https://github.com/advaitpaliwal/EPIC220266255). We could not open the page, so the period there may differ."
+1,EPIC 247455141,"3.07, 5.46 and 9.36",,"Vidar87, February 2018 (https://www.zooniverse.org/projects/ianc2/exoplanet-explorers/talk/821/550521?comment=912868), and A. Paliwal, October 2026 (https://github.com/advaitpaliwal/EPIC247455141)"
 1,EPIC 248780202,1.93 and 3.05,,"A. Paliwal, October 2026 (https://github.com/advaitpaliwal/EPIC248780202)"
-1,EPIC 206215704,2.91,,Adams et al. 2021 (https://arxiv.org/abs/2011.11698)
-1,"EPIC 201461352, 201796374 and 211828293","0.70, 0.41 and 0.70",,Adams et al. 2021 (https://arxiv.org/abs/2011.11698)
+1,EPIC 206215704,2.91,,"Vidar87, September 2017 (https://www.zooniverse.org/projects/ianc2/exoplanet-explorers/talk/821/320198?comment=735059), and Adams et al. 2021 (https://arxiv.org/abs/2011.11698)"
+1,"EPIC 201461352, 201796374 and 211828293","0.70, 0.41 and 0.70",,"Adams et al. 2021 (https://arxiv.org/abs/2011.11698). The last one: Vidar87, September 2017 (https://www.zooniverse.org/projects/ianc2/exoplanet-explorers/talk/821/320198?comment=723356)"
 1,EPIC 211314705 (K2-354),5.23 and 7.23,,Kovács 2020 (https://www.aanda.org/articles/aa/pdf/2020/11/aa38726-20.pdf)
-1,EPIC 248440276,12.1,,Dattilo et al. 2019 (https://doi.org/10.3847/1538-3881/ab0e12)
+1,EPIC 248440276,12.1,,"Dolorous_Edd, September 2017 (https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001l5s/#59ab45e5b94190007100026d), and Dattilo et al. 2019 (https://doi.org/10.3847/1538-3881/ab0e12)"
 1,EPIC 247094147,8.59,,Hidalgo Soto 2020 (https://riull.ull.es/xmlui/handle/915/24297). Was Marion-10 b.
 1,EPIC 249558025,2.60,,Hidalgo Soto 2020 (https://riull.ull.es/xmlui/handle/915/24297). Was Marion-11 b.
 1,EPIC 211525593,1.04,,"Hidalgo Soto 2020 (https://riull.ull.es/xmlui/handle/915/24297). Was Marion-50 b. Dattilo et al. (2019) have it at half the period, marked as junk."
 1,EPIC 246851148,7.27,,"zoo3hans, who credits Ivan, September 2017 (https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001l3k), and Hidalgo Soto 2020 (https://riull.ull.es/xmlui/handle/915/24297). Was Marion-52 b."
-1,EPIC 220522664 (K2-149),21.4,,Hidalgo Soto 2020 (https://riull.ull.es/xmlui/handle/915/24297). Was Marion-75 b.
-1,EPIC 248731669,14.05,,"ProtoJeb21, January 2018 (https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001l5s), and Hidalgo Soto 2020 (https://riull.ull.es/xmlui/handle/915/24297). Was Marion-G21 b."
+1,EPIC 220522664 (K2-149),21.4,,"Vidar87, October 2017 (https://www.zooniverse.org/projects/ianc2/exoplanet-explorers/talk/821/456532?comment=761690), and Hidalgo Soto 2020 (https://riull.ull.es/xmlui/handle/915/24297). Was Marion-75 b."
+1,EPIC 248731669,14.05,,"Vidar87, December 2017 (https://www.zooniverse.org/projects/ianc2/exoplanet-explorers/talk/821/487915?comment=826698), ProtoJeb21, January 2018 (https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001l5s), and Hidalgo Soto 2020 (https://riull.ull.es/xmlui/handle/915/24297). Was Marion-G21 b."
 2,EPIC 201390048 (K2-162),12.720,0.9,Santoni 2026 (https://doi.org/10.5281/zenodo.25399045)
 2,EPIC 201445392 (K2-8),1.939,1.1,Hidalgo Soto 2020 (https://riull.ull.es/xmlui/handle/915/24297)
 2,EPIC 206049452,6.949,1.1,Hidalgo Soto 2020 (https://riull.ull.es/xmlui/handle/915/24297)
 2,EPIC 211506851,3.387,1.3,Hidalgo Soto 2020 (https://riull.ull.es/xmlui/handle/915/24297)
 2,EPIC 211506851,6.860,1.5,Hidalgo Soto 2020 (https://riull.ull.es/xmlui/handle/915/24297)
-2,EPIC 211611158 (K2-185),14.777,1.1,de Leon et al. 2021 (https://arxiv.org/abs/2108.05621)
+2,EPIC 211611158 (K2-185),14.777,1.1,"ProtoJeb21, February 2018 (https://www.zooniverse.org/projects/ianc2/exoplanet-explorers/talk/821/548251?comment=912367), and de Leon et al. 2021 (https://arxiv.org/abs/2108.05621)"
 2,EPIC 212006318 (K2-375),2.543,1.5,"zoo3hans, Planet Hunters (https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001l84)"
 2,EPIC 212006318 (K2-375),30.662,2.4,"zoo3hans, Planet Hunters (https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001l84)"
 2,EPIC 212229602,6.461,2.0,Hidalgo Soto 2020 (https://riull.ull.es/xmlui/handle/915/24297)
 2,EPIC 212409658,4.128,2.4,Hidalgo Soto 2020 (https://riull.ull.es/xmlui/handle/915/24297)
-2,EPIC 212691422 (K2-196),22.307,2.5,"zoo3hans, Planet Hunters (https://talk.planethunters.org/boards/BPH0000008/discussions/DPH0001l7t)"
+2,EPIC 212691422 (K2-196),22.307,2.5,"ProtoJeb21, February 2018 (https://www.zooniverse.org/projects/ianc2/exoplanet-explorers/talk/821/548251?comment=912367), and zoo3hans, Planet Hunters (https://talk.planethunters.org/boards/BPH0000008/discussions/DPH0001l7t)"
 2,EPIC 214254518,10.644,1.4,Hidalgo Soto 2020 (https://riull.ull.es/xmlui/handle/915/24297)
-2,EPIC 220650843,2.953,1.3,"Hidalgo Soto 2020 (https://riull.ull.es/xmlui/handle/915/24297), with twice the period"
+2,EPIC 220650843,2.953,1.3,"ProtoJeb21, September 2017 (https://www.zooniverse.org/projects/ianc2/exoplanet-explorers/talk/821/320198?comment=716241), and Hidalgo Soto 2020 (https://riull.ull.es/xmlui/handle/915/24297), with twice the period"
 2,EPIC 228759584,14.802,1.6,"zoo3hans, Planet Hunters (https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001id0)"
 2,EPIC 230607978,0.701,1.3,Hidalgo Soto 2020 (https://riull.ull.es/xmlui/handle/915/24297)
 2,EPIC 231301799,3.189,1.6,"Dolorous_Edd, Planet Hunters (https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001idt), and Hidalgo Soto 2020. Our search found three, four and six times this period"
 2,EPIC 245928102,5.165,1.7,Hidalgo Soto 2020 (https://riull.ull.es/xmlui/handle/915/24297)
-2,EPIC 245955351,7.984,3.0,Hidalgo Soto 2020 (https://riull.ull.es/xmlui/handle/915/24297)
-2,EPIC 246061904,0.714,1.3,"a volunteer, Planet Hunters (https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001ie0)"
-2,EPIC 246061904,3.395,2.1,"a volunteer, Planet Hunters (https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001ie0), and Hidalgo Soto 2020"
+2,EPIC 245955351,7.984,3.0,"zoo3hans, October 2018, Planet Hunters (https://talk.planethunters.org/boards/BPH0000008/discussions/DPH0001l8o/#5bc78f59338e15005d0004c1), and Hidalgo Soto 2020 (https://riull.ull.es/xmlui/handle/915/24297)"
+2,EPIC 246061904,0.714,1.3,"zoo3hans, September 2017, Planet Hunters (https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001ie0)"
+2,EPIC 246061904,3.395,2.1,"zoo3hans, September 2017, Planet Hunters (https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001ie0), and Hidalgo Soto 2020"
 2,EPIC 246891819 (K2-395),16.435,2.3,"Dolorous_Edd, Planet Hunters (https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001l3k), and Hidalgo Soto 2020"
 2,EPIC 247384685,1.623,1.2,Hidalgo Soto 2020 (https://riull.ull.es/xmlui/handle/915/24297)
 2,EPIC 248527709,0.903,1.7,"zoo3hans, Planet Hunters, December 9, 2017 (https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001l5s), and Hidalgo Soto 2020 (https://riull.ull.es/xmlui/handle/915/24297)"
 2,EPIC 248828117,2.897,1.6,Hidalgo Soto 2020 (https://riull.ull.es/xmlui/handle/915/24297)
 2,EPIC 249363326,21.058,1.7,"Hidalgo Soto 2020 (https://riull.ull.es/xmlui/handle/915/24297), with half the period"
 2,EPIC 249373875,18.146,3.0,"zoo3hans, Planet Hunters (https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001l6i)"
-2,EPIC 249675967,9.950,2.6,"Georgieva 2018 (http://www.diva-portal.org/smash/get/diva2:1250657/FULLTEXT01.pdf), and Hidalgo Soto 2020"
-2,EPIC 249707254,12.344,1.5,Hidalgo Soto 2020 (https://riull.ull.es/xmlui/handle/915/24297)
+2,EPIC 249675967,9.950,2.6,"Dolorous_Edd, November 2017, Planet Hunters (https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001l6i/#5a1f0170b9419063d50040ed), Georgieva 2018 (http://www.diva-portal.org/smash/get/diva2:1250657/FULLTEXT01.pdf), and Hidalgo Soto 2020"
+2,EPIC 249707254,12.344,1.5,"Dolorous_Edd and zoo3hans, November 2017, Planet Hunters (https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001l6i/#5a1f0170b9419063d50040ed), and Hidalgo Soto 2020 (https://riull.ull.es/xmlui/handle/915/24297)"
 2,EPIC 249881494,7.226,1.2,Hidalgo Soto 2020 (https://riull.ull.es/xmlui/handle/915/24297)
-2,EPIC 250143219,3.471,1.3,Hidalgo Soto 2020 (https://riull.ull.es/xmlui/handle/915/24297)
+2,EPIC 250143219,3.471,1.3,"zoo3hans, November 2017, Planet Hunters (https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001l6i/#5a1f22ecb941906e40004272), and Hidalgo Soto 2020 (https://riull.ull.es/xmlui/handle/915/24297)"
 2,EPIC 251399501,5.617,1.6,"zoo3hans, Planet Hunters (https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001l71)"
 3,EPIC 220179502,6.594,1.2,"A. Paliwal on GitHub (https://github.com/advaitpaliwal/EPIC220179502), October 2026"
 3,EPIC 232198949,15.028,3.5,Hidalgo Soto 2020
 3,EPIC 232198949,26.455,3.3,Hidalgo Soto 2020
-3,EPIC 245989879,49.694,2.4,"The star was noticed by the volunteer zoo3hans in the Planet Hunters forum (https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001ie0) in 2017, with 33.56 days. That spacing uses one more dip, which EVEREST does not show"
-4,EPIC 211711685,"196.26 (49%, with TESS 97%) or others",2.6,"Kovács (2020) (https://arxiv.org/abs/2008.10075) noted one more dip of this star in campaign 5, without a date"
+3,EPIC 245989879,49.694,2.4,"The star was noticed by the volunteer zoo3hans in the Planet Hunters forum (https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001ie0) in 2017, with 33.55 days. That spacing uses one more dip, which EVEREST does not show"
+4,EPIC 211711685,"196.26 (49%, with TESS 97%) or others",2.6,"Dolorous_Edd, Planet Hunters, the first dip in October 2016 (https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001ici/#57fb7066d55a0c7bbb000a2b) and both dips on April 1, 2018 (https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001l71/#5ac14e2708855a4d0f000008). Kovács (2020) (https://arxiv.org/abs/2008.10075) noted one more dip of this star in campaign 5, without a date"
 4,EPIC 212157852,91.931,1.7,"ExoFOP (https://exofop.ipac.caltech.edu/tess/target.php?id=175193825) shows a spectrum of November 2018 and sharp images of November 2019, but no result"
-4,EPIC 212563850,"85.1, 78.0, 93.7 or others",1.8,Hidalgo Soto (2020) lists a second planet without a year. ProtoJeb21 had the star on a list in April 2021
-4,EPIC 211351097,"53.02 (16%, with TESS 75%) or others",3.0,"LaCourse & Jacobs (2018), one dip. Dholakia et al. (2020), both dips"
+4,EPIC 212563850,"85.1, 78.0, 93.7 or others",1.8,"JKD, Planet Hunters, March 2016 (""maybe a 2 planet system""), and zoo3hans there in June 2016, with the dip of September 26, 2015 (https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001ff3). Hidalgo Soto (2020) lists a second planet without a year. ProtoJeb21 had the star on a list in April 2021"
+4,EPIC 211351097,"53.02 (16%, with TESS 75%) or others",3.0,"Martti_Holst_Kristiansen, Planet Hunters, November 2015, the first dip (https://talk.planethunters.org/boards/BPH0000007/discussions/DPH00019on/#5638a9331cd22800b40002bc). LaCourse & Jacobs (2018), the first dip. JKD, Planet Hunters, October 2018, the second dip (https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001l84/#5bd4102b338e152123000248). Dholakia et al. (2020), both dips"

@@ -3,8 +3,8 @@
 **27 planet candidates around 27 stars that the K2 mission watched, with a test of what noise looks like and a search for planets with long years.** None of the candidates is confirmed.
 
 - Author: Jason Peyton ([ORCID 0009-0000-3123-2144](https://orcid.org/0009-0000-3123-2144)), Marion Survey, Long Beach, California (ogiebo@gmail.com)
-- Date: December 24, 2026
-- Version: 1.3
+- Date: December 24, 2026, last corrected on December 25, 2026
+- Version: 1.4
 - License: Creative Commons Attribution 4.0 (CC BY 4.0). Use it for anything, and name the source.
 
 ## What to know first
@@ -14,8 +14,15 @@
 3. **Five candidates rest on only two transits** (Marion-G63 to Marion-G66 and Marion-G68). Their years are right only if one planet makes both dips. Marion-G67 b rests on three, one of them in light from before the telescope pointed steadily.
 4. We expect about one of the 21 faint red dwarf signals on the lists to be noise. The limit of 6.2σ was set after we had measured the signals, so it could be a few more. The odds in the tables do not include noise.
 5. Numbers go on from Data Release 2 (Marion-116 and Marion-G62). A number is never changed or used again.
-6. Four more signals that we found had been reported by others. They are in `reported_first_by_others.csv`, with credit.
+6. Four more signals that we found had been reported by others. They are in `reported_first_by_others.csv`, with credit. **Two of the 27 had been seen before as well**, by the volunteer Vidar87 in 2017: Marion-128 b and Marion-G69 b. They keep their numbers but do not count as new.
 7. **For Data Releases 1 and 2:** the noise test in this release shows that our old limit of 5σ in the raw pixels was too low for red dwarfs. Thirteen K2 candidates of the first two releases lie below the new limit of 6.2σ: Marion-46 b, 49 b, 59 b, 67 b, 68 c, 69 c, 73 b, 76 b, 97 b, and Marion-G29 c, G33 b, G41 b and G61 b. All carry thin evidence already. Doubt these first.
+
+## Changes in version 1.4
+
+- `marion_candidates_3.csv`: a new note for Marion-124 b, on two neighbors that could be the source of its dips.
+- `../candidates.csv`: the new notes of Data Releases 1 to 3. No measured number changed.
+- `reported_first_by_others.csv`: the year that zoo3hans gave for EPIC 245989879 is 33.55 days.
+- `../papers/`: version 4 of the paper, with a title that says “candidates”. Its section “Changes in version 4” lists what was corrected.
 
 ## Changes in version 1.3
 
@@ -78,7 +85,7 @@ No candidate and no number in the other tables changed.
 | `star_radius_sun`, `star_mass_sun`, `star_teff_k` | Star radius and mass (Sun = 1, each with an error of 4%) and temperature in kelvin, from the brightness in the K band and the distance |
 | `period_d`, `t0_bjd_tdb` and their errors | Period in days, and the middle of one transit as a Barycentric Julian Date (TDB) |
 | `transit_length_h`, `depth_ppm` | Length of the transit in hours, and the square of the radius ratio in parts per million, corrected for the light of neighbors. The dip itself is up to a fifth deeper, because the middle of a star is brighter than its edge. Where `grazing` is yes, it is shallower. **For TESS stars**, in the table of all three releases, `depth_ppm` is the measured depth of the dip itself. |
-| `planet_radius_earth`, `radius_err_up`, `radius_err_down` | Planet radius (Earth = 1) and its errors. Where `grazing` is yes, the planet only grazes the edge of its star, and the radius is the middle of a wide range: the planet could be much larger, and also somewhat smaller, as the errors say. |
+| `planet_radius_earth`, `radius_err_up`, `radius_err_down` | Planet radius (Earth = 1) and its errors. Where `grazing` is yes, the planet may only graze the edge of its star, and the radius is the middle of a wide range: the planet could be much larger, and also somewhat smaller, as the errors say. |
 | `light_earth` | Light that the planet gets (Earth = 1) |
 | `habitable_zone` | `inside`, `warm edge` or empty, after Kopparapu et al. 2014 |
 | `transits_measured` | Number of transits with usable light in the raw pixels (`single_dips.csv` lists them one by one). For TESS stars, in the list of all three releases, it is the number in the light curves of the search |
@@ -96,7 +103,7 @@ Jason Peyton, an amateur astronomer, started the survey and set its goals. Claud
 
 ## How to cite
 
-- Paper: Peyton, J. 2026, The Marion Survey III: faint planets of red dwarfs and planets with long years in the light of K2, alphaXiv, https://www.alphaxiv.org/abs/2612.marion-survey-iii-faint-planets-long-years-k2
-- Data: Peyton, J. 2026, Marion Survey, Data Release 3: faint planets of red dwarfs and planets with long years in the light of K2, version 1.3.
+- Paper: Peyton, J. 2026, The Marion Survey III: faint planet candidates of red dwarfs and candidates with long years in the light of K2, alphaXiv, https://www.alphaxiv.org/abs/2612.marion-survey-iii-faint-planets-long-years-k2
+- Data: Peyton, J. 2026, Marion Survey, Data Release 3: faint planet candidates of red dwarfs and candidates with long years in the light of K2, version 1.4.
 
 If you find that one of these signals was reported before December 24, 2026, please write to ogiebo@gmail.com. We will credit whoever was first.

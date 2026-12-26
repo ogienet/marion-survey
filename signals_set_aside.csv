@@ -4,7 +4,6 @@ data_release,star,period_d,radius_earth,why
 1,TIC 91641193,1.96,,Dips of early and recent years differ in depth
 1,EPIC 205911796,2.201 and 5.13,,Two weak signals
 1,EPIC 211407435,18.73,,"Very clear, but it only grazes its star: a giant planet or a small star"
-1,EPIC 202137680,18.7,,Only two dips
 1,EPIC 215819745,1.54,,"Our two checks disagree on which star of a wide pair dims. Hidalgo Soto (2020) lists this period for the other star, EPIC 215819551."
 1,EPIC 205224877,1.78,,Our two checks disagree on whether the light is lost at the star
 1,EPIC 251580674,11.0,,Our two checks disagree on whether the light is lost at the star
@@ -44,7 +43,6 @@ data_release,star,period_d,radius_earth,why
 2,EPIC 247314223,0.573,1.1,"The dimming lasts 5 of 13.7 hours, too long for a planet"
 2,EPIC 247422570,16.384,2.9,Too weak in the raw pixels
 2,EPIC 248526107,0.488,1.1,Too weak in the raw pixels
-2,EPIC 248604454,4.141,1.1,"Noticed by the second check, but weak in the EVEREST light (3.6σ)"
 2,EPIC 249697701,1.197,0.6,"A shallower dip half a period away, and the dip lasts too long"
 2,EPIC 249811063,2.132,1.0,Too weak in the raw pixels
 3,EPIC 201097965,25.37,2.2,"Doubtful in the second check, and only 3.7σ in our own pixels"

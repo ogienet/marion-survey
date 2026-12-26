@@ -1,14 +1,14 @@
 # The Marion Survey II: planet candidates around orange and sun-like stars watched by K2
 
-Version 3, December 24, 2026 · Jason Peyton (ORCID [0009-0000-3123-2144](https://orcid.org/0009-0000-3123-2144))
+Version 4, December 25, 2026 · Jason Peyton (ORCID [0009-0000-3123-2144](https://orcid.org/0009-0000-3123-2144))
 
 Marion Survey, Long Beach, California · ogiebo@gmail.com
 
-This version corrects the first two, posted the same day. The candidates are the same. A list near the end says what changed.
+This version corrects the first three, posted on December 24. The candidates are the same. Volunteers had seen eight of them before us, and this version names them. A list near the end says what changed.
 
 ## Abstract
 
-We report 64 new planet candidates around 58 stars, found in the light that the Kepler space telescope recorded during its K2 mission. Of the stars, 49 are orange dwarfs and nine are more like the Sun. Nine already had planets or candidates that others had found. Of the candidates, 37 have radii of 1.6 Earth radii or less, so they may be solid rock. Two more measure about 1.5 but only graze their stars, so their sizes are very uncertain. We searched 31,873 stars and kept only signals that show in two published versions of the light and again in our own measurement of the raw pixels, except at one very bright star. Three of the candidates were probably seen before by a volunteer. A separate instance of the AI model that ran the search then measured every signal once more, without knowing which entries of its lists were false. It passed none of the 16 false signals that we had hidden there, and did not confirm nine of ours. We rate the evidence strong for nine candidates, fair for 20 and thin for 35. The most striking star is K2-116, a bright orange dwarf 163 light-years away with one known planet. We find three more signals there, with periods of 3.23, 4.01 and 5.62 days. If they are planets, all four are smaller than Venus. No candidate lies in a habitable zone, because K2 watched most stars for only 80 days, too short for the year of a mild planet around such stars. We add two larger candidates around red dwarfs from TESS, one of them with thin evidence. None of the candidates is confirmed.
+We report 64 planet candidates around 58 stars, 56 of them new as far as we know. They come from the light that the Kepler space telescope recorded during its K2 mission. Of the stars, 49 are orange dwarfs and nine are more like the Sun. Nine already had planets or candidates that others had found. Of the candidates, 37 have radii of 1.6 Earth radii or less, so they may be solid rock. Two more measure about 1.5 but may only graze their stars, so their sizes are very uncertain. We searched 31,873 stars and kept only signals that show in two published versions of the light and again in our own measurement of the raw pixels, except at one very bright star. Volunteers had seen eight of the candidates before us, three of them probably. A separate instance of the AI model that ran the search then measured every signal once more, without knowing which entries of its lists were false. It passed none of the 16 false signals that we had hidden there, and did not confirm nine of ours. We rate the evidence strong for nine candidates, fair for 20 and thin for 35. The most striking star is K2-116, a bright orange dwarf 163 light-years away with one known planet. We find three more signals there, with periods of 3.23, 4.01 and 5.62 days. If they are planets, all four are smaller than Venus. No candidate lies in a habitable zone, because K2 watched most stars for only 80 days, too short for the year of a mild planet around such stars. We add two larger candidates around red dwarfs from TESS, one of them with thin evidence. None of the candidates is confirmed.
 
 ## 1. Introduction
 
@@ -60,11 +60,17 @@ Two signals of our list scored below 7, Marion-91 b (6.1) and Marion-105 b (5.3)
 
 123 of the signals stand on none of the lists of planets and candidates that we collected for the first paper. We tested each of them as we tested the K2 signals there. One of them, at 35.05 days on EPIC 212499991, is most likely a known planet of that star, listed with 34.885 days, so we do not count it.
 
-- **Earlier reports.** We looked up every star on the ExoFOP site and in the tables of the NASA Exoplanet Archive, in the theses of [Georgieva (2018)](#references) and [Hidalgo Soto (2020)](#references), in the forum of Planet Hunters for campaigns 1 to 18, and in the full text of a dozen papers on K2 planets. For 31 signals on 28 stars we found an earlier report. They are in the appendix, with credit, and we do not count them. Three more were probably seen before. In a [forum post of April 2021](https://forum.kerbalspaceprogram.com/topic/201407-wip-kopernicus-1122-citizen-science-planet-pack/) the volunteer ProtoJeb21 listed the stars of Marion-84 and Marion-112, with the number and kind of their planets but without their periods. The list fits Marion-84 b, 84 c and 112 b. We leave these three on our lists and count them, but the credit for seeing them first is probably his.
+- **Earlier reports.** We looked up every star on the ExoFOP site and in the tables of the NASA Exoplanet Archive, in the theses of [Georgieva (2018)](#references) and [Hidalgo Soto (2020)](#references), in the forum of Planet Hunters for campaigns 1 to 18, and in the full text of a dozen papers on K2 planets. For 31 signals on 28 stars we found an earlier report. They are in the appendix, with credit, and we do not count them. Eight of our candidates had been seen by volunteers as well. We learned of that only after we had numbered them, and of five of them (Marion-83 b, 89 b, 89 c, G50 b and G55 b) only after version 3 of this paper. They keep their numbers, because the numbers are in use. But we do not count them as new, and the credit for seeing them first belongs to the volunteers:
+
+  - **Marion-83 b:** volunteers of [Exoplanet Explorers](https://www.zooniverse.org/projects/ianc2/exoplanet-explorers/talk/subjects/16631699). Nylfaen marked the signal as a transit on January 20, 2018, others followed, and ProtoJeb21 gave its year and size on February 5, with 9.769 days and 0.94 Earth radii.
+  - **Marion-84 b, 84 c and 112 b:** probably ProtoJeb21, whose [forum post of April 2021](https://forum.kerbalspaceprogram.com/topic/201407-wip-kopernicus-1122-citizen-science-planet-pack/) lists the two stars with the number and kind of their planets, but without their periods. The list fits these three.
+  - **Marion-89 b and c:** Vidar87, on [October 14, 2017](https://www.zooniverse.org/projects/ianc2/exoplanet-explorers/talk/821/320198?comment=758840), with 7.08 and 13.01 days.
+  - **Marion-G50 b:** Vidar87, on [January 12, 2018](https://www.zooniverse.org/projects/ianc2/exoplanet-explorers/talk/subjects/16714222), with 6.196 days, and others after that.
+  - **Marion-G55 b:** maddendd, on [January 17, 2018](https://www.zooniverse.org/projects/ianc2/exoplanet-explorers/talk/subjects/16705021), with 10.679 days, and others after that.
 - **Skydex and Zenodo.** On December 24 we compared all 219 candidates of our three papers with the 2,395 entries of [Skydex](https://skydex.org), an open index of discoveries in astronomy, and with the titles and abstracts of about 21,000 works on Zenodo. None of them claims one of our signals.
 - **Lists that we could not check.** del Alcázar et al. ([2021](https://doi.org/10.5281/zenodo.4728131)) found 220 new candidates in K2 data, most of them around faint low-mass stars. Their text names only one, EPIC 248828117, which is in our appendix too. As far as we know, the full list is not public, so some of our K2 candidates may be on it. Cao ([2026](https://doi.org/10.5281/zenodo.24233587)) has a catalog of 32,651 TESS signals, but its files are closed to readers. It may hold our two TESS candidates.
 - **Raw pixels.** We measured the light again from the raw pixels of the telescope with our own program, which fits the dip together with the slow changes of the star and the roll of the spacecraft. We kept signals of 5σ or more. 18 signals failed here.
-- **The right star.** We checked where in the image the light is lost, and whether any star that Gaia sees nearby could cause the dip. Two signals belong to other stars. One star, K2-116, is so bright that its image overflows. There our own measurement fails, for its known planet too, and we relied on the second check, which added up the overflowing columns.
+- **The right star.** We checked where in the image the light is lost, and whether any star that Gaia sees nearby could cause the dip. Two signals belong to other stars. For Marion-92 b and 106 b the pixels do not settle it (Section 5). One star, K2-116, is so bright that its image overflows. There our own measurement fails, for its known planet too, and we relied on the second check, which added up the overflowing columns.
 - **Pairs of stars.** We compared odd and even dips, and looked for a second dip half a period later.
 - **Second check.** A separate instance of the same AI model wrote and ran its own programs on the raw pixels. Its lists held 76 of our signals, and we had hidden 16 false signals and six known planets among them. It passed none of the false signals and five of the six planets. The sixth, K2-334 b, we had entered with a wrong transit time by mistake, and the checker turned it down. Of our own signals it passed 67, called six doubtful and turned down three. We dropped all of those nine.
 
@@ -76,7 +82,7 @@ Two signals of our list scored below 7, Marion-91 b (6.1) and Marion-105 b (5.3)
 
 ## 5. The candidates
 
-Tables 2 and 3 list all 66 candidates, the two from TESS included. Of the 64 from K2, 37 have radii of 1.6 Earth radii or less, four lie between 1.6 and 1.85, and 21 are larger. Two more, Marion-98 b and Marion-112 b, measure about 1.5, but they graze their stars and could be much larger. Four circle their star in less than a day. Four stars have two new candidates each, and K2-116 has three. The five smallest, Marion-105 d, Marion-105 b, Marion-78 b, Marion-105 c and Marion-109 b, measure 0.60 to 0.72 Earth radii. The longest year is that of Marion-G47 b, 39.5 days. The mildest planet, Marion-111 b, gets 3.7 times as much light as Earth. Venus gets 1.9 times.
+Tables 2 and 3 list all 66 candidates, the two from TESS included. Of the 64 from K2, 37 have radii of 1.6 Earth radii or less, four lie between 1.6 and 1.85, and 21 are larger. Two more, Marion-98 b and Marion-112 b, measure about 1.5, but they may only graze their stars and could be much larger. The total of 119 small candidates that we give on GitHub counts these two as well. Four circle their star in less than a day. Four stars have two of our candidates each, and K2-116 has three. The five smallest, Marion-105 d, Marion-105 b, Marion-78 b, Marion-105 c and Marion-109 b, measure 0.60 to 0.72 Earth radii. The longest year is that of Marion-G47 b, 39.5 days. The mildest planet, Marion-111 b, gets 3.7 times as much light as Earth. Venus gets 1.9 times.
 
 **Table 2. Positions and timing.** Magnitudes are in the Kepler band for EPIC stars and in the TESS band for TIC stars. Digits in parentheses are the uncertainty in the last places. Times are Barycentric Julian Dates in the TDB scale. Positions are for epoch 2016 (EPIC stars) and 2000 (TIC stars). The last column counts the transits with usable light: in the search for TIC stars, in the raw pixels for EPIC stars.
 
@@ -149,7 +155,7 @@ Tables 2 and 3 list all 66 candidates, the two from TESS included. Of the 64 fro
 | Marion-G61 b | EPIC 246131569 | 350.1447 | −6.4550 | 14.8 | 20.789(6) | 7795.3749(86) | 4 |
 | Marion-G62 b | EPIC 201658195 | 176.0566 | 2.9459 | 14.6 | 18.9274(28) | 6851.1226(42) | 5 |
 
-**Table 3. Stars and planets.** Star radii and masses are in units of the Sun, planet radii in units of Earth, and light in units of what Earth gets from the Sun. The errors of the planet radii include 4% for the star. Depth is the square of the radius ratio for K2 stars and the measured dip for the two TESS stars. Marion-98 b, 112 b, G52 b, G56 b and G58 b graze their stars. Their radii are middle values with wide errors, and the planets could be much larger. Their dips are also shallower than the depths in the table: averaged over the transit, K2 saw 0.03% for Marion-112 b and G52 b, 0.02% for G56 b, 0.07% for G58 b and 0.01% for 98 b.
+**Table 3. Stars and planets.** Star radii and masses are in units of the Sun, planet radii in units of Earth, and light in units of what Earth gets from the Sun. The errors of the planet radii include 4% for the star. Depth is the square of the radius ratio for K2 stars and the measured dip for the two TESS stars. Marion-98 b, 112 b, G52 b, G56 b and G58 b may only graze their stars. By the middle values of the fits, G56 b and G58 b do. The radii of all five are middle values. Except for G52 b they have wide errors, and the planets could be much larger. Their dips are also shallower than the depths in the table: averaged over the transit, K2 saw 0.03% for Marion-112 b and G52 b, 0.02% for G56 b, 0.07% for G58 b and 0.01% for 98 b.
 
 | Name | Distance (pc) | Star radius | Star mass | Star temp. (K) | Depth (%) | Length (h) | Planet radius | Light | Evidence | Odds false |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -232,24 +238,26 @@ Tables 2 and 3 list all 66 candidates, the two from TESS included. Of the 64 fro
 
 **Sizes.** The depths come from our own light curves of the raw pixels, those of K2-116 aside. In the published EVEREST light the dips of our K2 candidates are 14% shallower in the median, which would make the planets 7% smaller. Part of the gap may come from EVEREST, which can eat into faint dips and does not take off the light of neighbor stars. Part of it may be luck, because a signal also had to pass a limit in our own light.
 
-**Stars shared with others.** Nine of the stars have planets or candidates that others found first, at other periods: Marion-105 is K2-116, with a planet at 4.66 days ([Vanderburg et al. 2016](https://arxiv.org/abs/1511.07820); Dressing et al. 2017), and Marion-111 is K2-17, with one at 17.97 days ([Foreman-Mackey et al. 2015](https://arxiv.org/abs/1502.04715); validated by Montet et al. 2015). Marion-84 has candidates at 0.889 days (Dattilo et al. 2019) and 11.57 days ([Lafarga et al. 2026](https://arxiv.org/abs/2603.22597)), Marion-88 at 4.26 days and Marion-95 at 3.44 days (both Dattilo et al. 2019), Marion-101 at 10.55 days (Kruse et al. 2019), Marion-112 at 7.56 days (Dattilo et al. 2019; [Zink et al. 2021](https://arxiv.org/abs/2109.02675)) and 25.43 days (Zink et al. 2021), Marion-G50 at 3.99 days ([Zink et al. 2019](https://arxiv.org/abs/1903.00474); Dattilo et al. 2019), and Marion-G58 at 3.09 days (Dattilo et al. 2019; Zink et al. 2021).
+**Stars shared with others.** Nine of the stars have planets or candidates that others found first, at other periods: Marion-105 is K2-116, with a planet at 4.66 days ([Vanderburg et al. 2016](https://arxiv.org/abs/1511.07820); Dressing et al. 2017), and Marion-111 is K2-17, with one at 17.97 days ([Foreman-Mackey et al. 2015](https://arxiv.org/abs/1502.04715); validated by Montet et al. 2015). Marion-84 has candidates at 0.889 days (Dattilo et al. 2019) and 11.57 days ([Lafarga et al. 2026](https://arxiv.org/abs/2603.22597)), Marion-88 at 4.26 days and Marion-95 at 3.44 days (both Dattilo et al. 2019), Marion-101 at 10.55 days (Kruse et al. 2019), Marion-112 at 7.56 days (Dattilo et al. 2019; [Zink et al. 2021](https://arxiv.org/abs/2109.02675)) and 25.43 days (Zink et al. 2021), Marion-G50 at 3.99 days ([Dolorous_Edd, August 2017](https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001ie0/#59819cba61ec367dbe00070a); [Zink et al. 2019](https://arxiv.org/abs/1903.00474); Dattilo et al. 2019), and Marion-G58 at 3.09 days ([Vidar87, October 2017](https://www.zooniverse.org/projects/ianc2/exoplanet-explorers/talk/821/434781?comment=751057); Dattilo et al. 2019; Zink et al. 2021).
 
 **Notes on single stars.**
 
-- **Marion-78 b** has 0.62 Earth radii and circles its star in 15 hours. The star is 216 light-years away and has a magnitude of 11.5. The NASA archive lists only 23 planets that small. Gaia finds the position of the star restless (RUWE 2.3). An unseen companion is possible, and the planet would then be larger.
-- **Marion-81 b** has a fainter star at 1.4″, 3.8 magnitudes below its own. If the planet circled that star, it would be several times larger than we say.
+- **Marion-78 b** has 0.62 Earth radii and circles its star in 15 hours. The star is 216 light-years away and has a magnitude of 11.5. The NASA archive lists only 23 planets that small. Gaia finds the position of the star restless (RUWE 2.3). An unseen companion is possible, and the planet would then be larger. ExoFOP has sharp images of this star of June 2019, from the WIYN telescope, but no planet and no candidate. So somebody may have seen the dips before us.
+- **Marion-81 b** has a fainter star at 1.4″, 3.8 magnitudes below its own. If the planet circled that star, it would be several times larger than we say. ExoFOP has a spectrum of November 2018 and sharp images of November 2019, but no planet and no candidate. So here, too, somebody may have been first. We know of no report, so we still count it as new.
 - **Marion-84 b** and **c** (0.96 and 1.40 Earth radii) share their star with two candidates that others found, at 0.889 days (Dattilo et al. 2019) and 11.57 days (Lafarga et al. 2026). All four would circle closer than Mercury does to the Sun.
 - **Marion-86 b** has an orange dwarf 313 light-years away as its star. We measured four transits with flat bottoms.
 - **Marion-90 b** circles the second-brightest star of the list (magnitude 10.6).
 - **Marion-91 b** is weaker in the search than our limit (6.1), but both checks of the raw pixels show it clearly. A second signal of this star, at 1.63 days, has a shallower dip half way and is set aside.
+- **Marion-92 b** has a star 20″ away that is only a tenth as bright. It would have to dim by about 0.1% to make the dips, and the raw pixels do not rule that out.
 - **Marion-96 b** and **Marion-107 b** are weak in K2SFF when the second checker measures them there, at 1.8σ and 1.4σ. EVEREST shows them at 7.7σ and 7.1σ, and our own light at 7.0σ and 6.8σ.
-- **Marion-98 b** may be more than a grazing planet. The lost light lies 4.1″ ± 1.3″ beside the star, where Gaia sees nothing, and its odd and even dips differ a little.
-- **Marion-99 b** may have a companion. The second check passed a further signal of this star at 6.85 days, but it reaches only 4σ in our own pixels, so we leave it out.
+- **Marion-98 b** may be something other than a planet. The lost light lies 4.1″ ± 1.3″ beside the star, where Gaia sees nothing, and its odd and even dips differ a little.
+- **Marion-99.** Something massive pulls on this one, most likely a second star. Gaia DR4 sees it speed up sideways, at 29σ, by 0.23 km/s in a year. A star within about 30 times the distance from Earth to the Sun would do that. The planet could circle either of the two, and if the second star gives light, the planet is larger than we say.
+- **Marion-99 b** may have a neighbor planet. The second check passed a further signal of this star at 6.85 days, but it reaches only 4σ in our own pixels, so we leave it out.
 - **Marion-103 b** was in the training set that Dattilo et al. (2019) made for their program. They had labeled this signal junk, which means neither a planet nor a pair of stars.
 - **Marion-105 b**, **c** and **d** join the known planet of K2-116. The next section is about them.
-- **Marion-106 b** has a brighter companion 7.8″ away that puts most of the light into our aperture. We corrected the depth for that.
+- **Marion-106 b** has a brighter companion 7.8″ away that puts most of the light into our aperture. We corrected the depth for that. But the companion would only have to dim by 0.005% to make the dips, and neither the raw pixels nor Gaia can tell which of the two it is. The planet may circle that star. Then it would be smaller.
 - **Marion-110 b** belongs to a close pair of stars, 0.5″ apart, of which the second is 3.4 magnitudes fainter. The planet could circle either. The position of the star is very restless (RUWE 5.8).
-- **Marion-111 b** would be a second planet of K2-17, whose planet b has a year of 17.97 days. We have only three transits. In EVEREST they agree with each other, but they are only 0.038% deep. In our own light they are deeper and differ, with 0.09%, 0.04% and 0.07%. With the EVEREST depth the planet would have 1.3 Earth radii instead of 1.6.
+- **Marion-111 b** would be a second planet of K2-17, whose planet b has a year of 17.97 days. We have only three transits. In EVEREST they agree with each other, but they are only 0.038% deep. In our own light they are deeper and differ, with 0.09%, 0.04% and 0.07%. With the EVEREST depth the planet would have 1.3 Earth radii instead of 1.6. In 2017 the project Exoplanet Explorers showed its volunteers a [signal of this star at 15.009 days](https://www.zooniverse.org/projects/ianc2/exoplanet-explorers/talk/subjects/8494204), half of our year. Some took it for a possible transit, and the volunteer shutcheon called it noise. Half way between our dips, EVEREST shows 0.009% ± 0.003% in the mean, against 0.033% at our dips. So equal dips every 15 days do not fit. But a shallow dip half way may be there, and a pair of stars could make that.
 - **Marion-112 b** has odd and even dips that may differ (2σ to 3σ). Its year could be 5.2 days, or two stars eclipse each other.
 - **Marion-114 b** is weak, and in our images the lost light sits 4.0″ ± 1.2″ west of the star. No other star that Gaia sees is there.
 - **Marion-115 b** shows in two campaigns in our light and in EVEREST, but K2SFF sees nothing in the second one.
@@ -288,19 +296,19 @@ The other batch gave no candidate. Of its 17 unlisted signals, 15 vanished or mo
 
 - **Noise.** We expect that a few of the candidates are noise, most likely among those with thin evidence, with three or four dips, or with periods below a day.
 - **A higher limit (note added with Data Release 3).** The third paper of this survey (Peyton 2026c) measured 78 signals that must be noise, because the search had found them in light turned upside down. In our own measurement of the raw pixels, 13 of the 63 from red dwarfs reached 5σ, the limit of this paper. None of the 15 from orange and sun-like stars did. We now ask for 6.2σ everywhere. Two candidates of this paper lie between the two limits, Marion-97 b and Marion-G61 b. Both circle orange dwarfs and are graded thin. They passed the second check, so they stay on the lists, but doubt them first.
-- **Hidden stars.** We took no sharp images, but ExoFOP has them for six of our stars, from the WIYN telescope (Marion-78, 81, 84 and 88), Gemini South (Marion-95) and Keck (Marion-111). It names one companion, the faint star beside Marion-81. A faint companion within an arcsecond would make the planet larger than we say, and a pair of eclipsing stars could imitate one. The odds in Table 3 allow for both.
+- **Hidden stars.** We took no sharp images, but ExoFOP has them for six of our stars, from the WIYN telescope (Marion-78, 81, 84 and 88), Gemini South (Marion-95) and Keck (Marion-111). It names one companion, the faint star beside Marion-81. For Marion-92 b and 106 b another star further out could be the source (Section 5). A faint companion within an arcsecond would make the planet larger than we say, and a pair of eclipsing stars could imitate one. The odds in Table 3 allow for both.
 - **Shared light.** All checks used the same recorded light, so they are not fully independent. A second telescope would be.
 - **Period errors.** K2 saw most of these stars only once, years ago. For a candidate with a period of 15 days the predicted time of a transit in 2027 is uncertain by several hours to a day, so the next transit needs a long watch or a search in other light. The exceptions are the stars that K2 watched twice.
-- **Earlier claims.** Many private searches are posted online every week, and we cannot read them all. Two large lists are not public (Section 4). Somebody may have been first.
+- **Earlier claims.** Many private searches are posted online every week, and we cannot read them all. Two large lists are not public (Section 4). Volunteers were first with eight of our candidates, and there may be more.
 
 **What would settle it.** Most of the dips are too shallow for TESS. For the candidates with TESS light we would expect 4σ at best, and we see nothing that decides. Most of the candidates need a large telescope on the ground, a space telescope such as CHEOPS, or a measurement of the star’s wobble. The best targets for that are K2-116 and the bright stars of Marion-90 b, Marion-91 b, Marion-88 b and Marion-78 b, with magnitudes between 10.3 and 11.5. The deepest dips are those of the two TESS candidates, Marion-G42 b (0.50%) and Marion-G43 b (0.36%). Among the K2 candidates they reach 0.15%, for Marion-G51 b. Telescopes of about 1 meter on the ground may catch these.
 
 ## 8. Conclusions
 
-- We found 64 planet candidates around 58 stars of the K2 mission that no list of planets or candidates we know of contains, though a volunteer probably saw three of them before. Of these, 37 measure 1.6 Earth radii or less.
+- We found 64 planet candidates around 58 stars of the K2 mission. Volunteers had seen eight of them before us, and the other 56 are new as far as we know. Of the 64, 37 measure 1.6 Earth radii or less.
 - K2-116 may have four planets smaller than Venus, all closer to it than 0.06 times the distance from Earth to the Sun. It is close and bright enough for a space telescope to test.
 - For planets of 1.2 to 1.6 Earth radii, the search finds more than eight out of ten at periods below five days, and about half between ten and twenty.
-- 31 more signals that stand on none of the usual lists had been reported before in two theses, by the volunteers of Planet Hunters, in a paper, or in a private search. Lists of K2 planets should take them in.
+- 31 more signals that stand on none of the usual lists had been reported before in two theses, by the volunteers of Planet Hunters and Exoplanet Explorers, in a paper, or in a private search. Lists of K2 planets should take them in.
 - The first two papers together list 192 candidates around 173 stars. None is confirmed.
 
 ## Use of AI, data and acknowledgments
@@ -309,7 +317,18 @@ The other batch gave no candidate. Of its 17 unlisted signals, 15 vanished or mo
 
 **Data.** Every measurement comes from public archives: MAST for the K2 and TESS data, the ESA Gaia archive, and 2MASS. The lists of earlier finds are those of the first paper and those named in Section 4. A data package, Marion Survey Data Release 2, goes with this paper. It holds the tables, the light curves of every candidate star, every single dip that we measured, the results of the checks, the fake planets and the code. It is public, with the packages of the other papers, at [github.com/ogienet/marion-survey](https://github.com/ogienet/marion-survey).
 
-**Acknowledgments.** This work uses data from the Kepler, K2 and TESS missions, which were funded by NASA’s Science Mission Directorate and obtained from the MAST archive at the Space Telescope Science Institute; from the ESA mission Gaia, processed by the Gaia Data Processing and Analysis Consortium; and from the Two Micron All Sky Survey, a joint project of the University of Massachusetts and IPAC/Caltech, funded by NASA and the National Science Foundation. It made use of the NASA/IPAC Infrared Science Archive, the NASA Exoplanet Archive and the Exoplanet Follow-up Observation Program website, all operated by Caltech under contract with NASA. We thank the volunteers of Planet Hunters, whose public lists of K2 finds go deeper than most papers. Software: astropy, batman, matplotlib, numba, numpy, pandas, REBOUND, scipy and TRICERATOPS.
+**Acknowledgments.** This work uses data from the Kepler, K2 and TESS missions, which were funded by NASA’s Science Mission Directorate and obtained from the MAST archive at the Space Telescope Science Institute; from the ESA mission Gaia, processed by the Gaia Data Processing and Analysis Consortium; and from the Two Micron All Sky Survey, a joint project of the University of Massachusetts and IPAC/Caltech, funded by NASA and the National Science Foundation. It made use of the NASA/IPAC Infrared Science Archive, the NASA Exoplanet Archive and the Exoplanet Follow-up Observation Program website, all operated by Caltech under contract with NASA. We thank the volunteers of Planet Hunters and Exoplanet Explorers, whose public lists of K2 finds go deeper than most papers. Software: astropy, batman, matplotlib, numba, numpy, pandas, REBOUND, scipy and TRICERATOPS.
+
+## Changes in version 4
+
+- **Credit.** Volunteers had seen five more of our candidates before us: Marion-83 b, 89 b, 89 c, G50 b and G55 b. With the three of ProtoJeb21's list that makes eight. Section 4 names them, and we no longer count the eight as new. Seven signals of Table 4, the known one of Marion-G50 and that of Marion-G58 have earlier finders than the ones that we had named, and “a volunteer” there is zoo3hans.
+- **Second stars.** New notes on Marion-92, 99 and 106. Something massive, most likely a second star, pulls on Marion-99.
+- **Sharp images.** The notes on Marion-78 and 81 say that somebody may have seen the dips before us.
+- **Marion-111 b.** A signal at half its year was known to volunteers, and a shallow dip half way between ours may be there.
+- **Grazing.** The word was too strong for three of the five candidates.
+- **A signal with a number.** The signal of 4.141 days in Table 5 is Marion-83 c now.
+
+No candidate was added or removed.
 
 ## Changes in version 3
 
@@ -331,7 +350,7 @@ No candidate and no number in the tables of candidates changed.
 
 ## Appendix: signals that we do not count
 
-**Table 4. Signals that others reported first.** Our search found them too. They stand on none of the usual lists. Radii are ours, from the depth of the dip in the search. “Planet Hunters” are the public lists of the volunteers named.
+**Table 4. Signals that others reported first.** Our search found them too. They stand on none of the usual lists. Radii are ours, from the depth of the dip in the search. “Planet Hunters” are the public lists of the volunteers named, and links to their names lead to the forum of Exoplanet Explorers.
 
 | Star | Period (days) | Radius (Earth = 1) | First reported by |
 | --- | --- | --- | --- |
@@ -340,31 +359,31 @@ No candidate and no number in the tables of candidates changed.
 | EPIC 206049452 | 6.949 | 1.1 | [Hidalgo Soto 2020](https://riull.ull.es/xmlui/handle/915/24297) |
 | EPIC 211506851 | 3.387 | 1.3 | [Hidalgo Soto 2020](https://riull.ull.es/xmlui/handle/915/24297) |
 | EPIC 211506851 | 6.860 | 1.5 | [Hidalgo Soto 2020](https://riull.ull.es/xmlui/handle/915/24297) |
-| EPIC 211611158 (K2-185) | 14.777 | 1.1 | [de Leon et al. 2021](https://arxiv.org/abs/2108.05621) |
+| EPIC 211611158 (K2-185) | 14.777 | 1.1 | [ProtoJeb21, February 2018](https://www.zooniverse.org/projects/ianc2/exoplanet-explorers/talk/821/548251?comment=912367), and [de Leon et al. 2021](https://arxiv.org/abs/2108.05621) |
 | EPIC 212006318 (K2-375) | 2.543 | 1.5 | zoo3hans, [Planet Hunters](https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001l84) |
 | EPIC 212006318 (K2-375) | 30.662 | 2.4 | zoo3hans, [Planet Hunters](https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001l84) |
 | EPIC 212229602 | 6.461 | 2.0 | [Hidalgo Soto 2020](https://riull.ull.es/xmlui/handle/915/24297) |
 | EPIC 212409658 | 4.128 | 2.4 | [Hidalgo Soto 2020](https://riull.ull.es/xmlui/handle/915/24297) |
-| EPIC 212691422 (K2-196) | 22.307 | 2.5 | zoo3hans, [Planet Hunters](https://talk.planethunters.org/boards/BPH0000008/discussions/DPH0001l7t) |
+| EPIC 212691422 (K2-196) | 22.307 | 2.5 | [ProtoJeb21, February 2018](https://www.zooniverse.org/projects/ianc2/exoplanet-explorers/talk/821/548251?comment=912367), and zoo3hans, [Planet Hunters](https://talk.planethunters.org/boards/BPH0000008/discussions/DPH0001l7t) |
 | EPIC 214254518 | 10.644 | 1.4 | [Hidalgo Soto 2020](https://riull.ull.es/xmlui/handle/915/24297) |
-| EPIC 220650843 | 2.953 | 1.3 | [Hidalgo Soto 2020](https://riull.ull.es/xmlui/handle/915/24297), with twice the period |
+| EPIC 220650843 | 2.953 | 1.3 | [ProtoJeb21, September 2017](https://www.zooniverse.org/projects/ianc2/exoplanet-explorers/talk/821/320198?comment=716241), and [Hidalgo Soto 2020](https://riull.ull.es/xmlui/handle/915/24297), with twice the period |
 | EPIC 228759584 | 14.802 | 1.6 | zoo3hans, [Planet Hunters](https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001id0) |
 | EPIC 230607978 | 0.701 | 1.3 | [Hidalgo Soto 2020](https://riull.ull.es/xmlui/handle/915/24297) |
 | EPIC 231301799 | 3.189 | 1.6 | Dolorous_Edd, [Planet Hunters](https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001idt), and Hidalgo Soto 2020. Our search found three, four and six times this period |
 | EPIC 245928102 | 5.165 | 1.7 | [Hidalgo Soto 2020](https://riull.ull.es/xmlui/handle/915/24297) |
-| EPIC 245955351 | 7.984 | 3.0 | [Hidalgo Soto 2020](https://riull.ull.es/xmlui/handle/915/24297) |
-| EPIC 246061904 | 0.714 | 1.3 | a volunteer, [Planet Hunters](https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001ie0) |
-| EPIC 246061904 | 3.395 | 2.1 | a volunteer, [Planet Hunters](https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001ie0), and Hidalgo Soto 2020 |
+| EPIC 245955351 | 7.984 | 3.0 | zoo3hans, October 2018, [Planet Hunters](https://talk.planethunters.org/boards/BPH0000008/discussions/DPH0001l8o/#5bc78f59338e15005d0004c1), and [Hidalgo Soto 2020](https://riull.ull.es/xmlui/handle/915/24297) |
+| EPIC 246061904 | 0.714 | 1.3 | zoo3hans, September 2017, [Planet Hunters](https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001ie0) |
+| EPIC 246061904 | 3.395 | 2.1 | zoo3hans, September 2017, [Planet Hunters](https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001ie0), and Hidalgo Soto 2020 |
 | EPIC 246891819 (K2-395) | 16.435 | 2.3 | Dolorous_Edd, [Planet Hunters](https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001l3k), and Hidalgo Soto 2020 |
 | EPIC 247384685 | 1.623 | 1.2 | [Hidalgo Soto 2020](https://riull.ull.es/xmlui/handle/915/24297) |
-| EPIC 248527709 | 0.903 | 1.7 | [zoo3hans, December 2017](https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001l5s), and [Hidalgo Soto 2020](https://riull.ull.es/xmlui/handle/915/24297) |
+| EPIC 248527709 | 0.903 | 1.7 | zoo3hans, December 2017, [Planet Hunters](https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001l5s), and [Hidalgo Soto 2020](https://riull.ull.es/xmlui/handle/915/24297) |
 | EPIC 248828117 | 2.897 | 1.6 | [Hidalgo Soto 2020](https://riull.ull.es/xmlui/handle/915/24297) |
 | EPIC 249363326 | 21.058 | 1.7 | [Hidalgo Soto 2020](https://riull.ull.es/xmlui/handle/915/24297), with half the period |
 | EPIC 249373875 | 18.146 | 3.0 | zoo3hans, [Planet Hunters](https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001l6i) |
-| EPIC 249675967 | 9.950 | 2.6 | [Georgieva 2018](http://www.diva-portal.org/smash/get/diva2:1250657/FULLTEXT01.pdf), and Hidalgo Soto 2020 |
-| EPIC 249707254 | 12.344 | 1.5 | [Hidalgo Soto 2020](https://riull.ull.es/xmlui/handle/915/24297) |
+| EPIC 249675967 | 9.950 | 2.6 | Dolorous_Edd, November 2017, [Planet Hunters](https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001l6i/#5a1f0170b9419063d50040ed), [Georgieva 2018](http://www.diva-portal.org/smash/get/diva2:1250657/FULLTEXT01.pdf), and Hidalgo Soto 2020 |
+| EPIC 249707254 | 12.344 | 1.5 | Dolorous_Edd and zoo3hans, November 2017, [Planet Hunters](https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001l6i/#5a1f0170b9419063d50040ed), and [Hidalgo Soto 2020](https://riull.ull.es/xmlui/handle/915/24297) |
 | EPIC 249881494 | 7.226 | 1.2 | [Hidalgo Soto 2020](https://riull.ull.es/xmlui/handle/915/24297) |
-| EPIC 250143219 | 3.471 | 1.3 | [Hidalgo Soto 2020](https://riull.ull.es/xmlui/handle/915/24297) |
+| EPIC 250143219 | 3.471 | 1.3 | zoo3hans, November 2017, [Planet Hunters](https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001l6i/#5a1f22ecb941906e40004272), and [Hidalgo Soto 2020](https://riull.ull.es/xmlui/handle/915/24297) |
 | EPIC 251399501 | 5.617 | 1.6 | zoo3hans, [Planet Hunters](https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001l71) |
 
 **Table 5. Signals set aside.** They passed the search, but not one of the later tests. EPIC 212881943 and EPIC 248604454 scored below 7 in the search. The second checker had noticed them. Some may still be planets.
@@ -399,7 +418,7 @@ No candidate and no number in the tables of candidates changed.
 | EPIC 247314223 | 0.573 | 1.1 | The dimming lasts 5 of 13.7 hours, too long for a planet |
 | EPIC 247422570 | 16.384 | 2.9 | Too weak in the raw pixels |
 | EPIC 248526107 | 0.488 | 1.1 | Too weak in the raw pixels |
-| EPIC 248604454 | 4.141 | 1.1 | Noticed by the second check, but weak in the EVEREST light (3.6σ) |
+| EPIC 248604454 | 4.141 | 1.1 | Noticed by the second check, but weak in the EVEREST light (3.6σ). Now Marion-83 c, in the fourth paper of this survey |
 | EPIC 249697701 | 1.197 | 0.6 | A shallower dip half a period away, and the dip lasts too long |
 | EPIC 249811063 | 2.132 | 1.0 | Too weak in the raw pixels |
 
@@ -414,6 +433,7 @@ No candidate and no number in the tables of candidates changed.
 - de Leon, J. P., et al. 2021, planets in overlapping K2 campaigns. [arXiv:2108.05621](https://arxiv.org/abs/2108.05621)
 - del Alcázar, M., del Ser, D., & Fors, O. 2021, TFAW K2 survey: an insight into a few hundreds of new Earth-sized planetary candidates. [doi:10.5281/zenodo.4728131](https://doi.org/10.5281/zenodo.4728131)
 - Dressing, C. D., et al. 2017, planets of low-mass stars in K2 campaigns 1 to 7. [arXiv:1703.07416](https://arxiv.org/abs/1703.07416)
+- Exoplanet Explorers volunteers 2017 and 2018, remarks on signals of K2. [zooniverse.org](https://www.zooniverse.org/projects/ianc2/exoplanet-explorers/talk)
 - Foreman-Mackey, D., et al. 2015, planet candidates from K2 campaign 1. [arXiv:1502.04715](https://arxiv.org/abs/1502.04715)
 - Gaia Collaboration 2016, the Gaia mission. [arXiv:1609.04153](https://arxiv.org/abs/1609.04153)
 - Georgieva, I. 2018, Searching for Exoplanets in K2 Data, master's thesis, Luleå University of Technology. [diva-portal.org](http://www.diva-portal.org/smash/get/diva2:1250657/FULLTEXT01.pdf)
@@ -427,7 +447,8 @@ No candidate and no number in the tables of candidates changed.
 - Montet, B. T., et al. 2015, validation of planets in K2 campaign 1. [arXiv:1503.07866](https://arxiv.org/abs/1503.07866)
 - Pecaut, M. J., & Mamajek, E. E. 2013, colors and temperatures of dwarf stars. [arXiv:1307.2657](https://arxiv.org/abs/1307.2657)
 - Peyton, J. 2026a, The Marion Survey: rocky planet candidates around red dwarfs, with Data Release 1 (first paper). [alphaxiv.org/abs/2612.marion-survey-rocky-planet-candidates](https://www.alphaxiv.org/abs/2612.marion-survey-rocky-planet-candidates)
-- Peyton, J. 2026c, The Marion Survey III: faint planets of red dwarfs and planets with long years in the light of K2, with Data Release 3 (third paper). [alphaxiv.org/abs/2612.marion-survey-iii-faint-planets-long-years-k2](https://www.alphaxiv.org/abs/2612.marion-survey-iii-faint-planets-long-years-k2)
+- Peyton, J. 2026c, The Marion Survey III: faint planet candidates of red dwarfs and candidates with long years in the light of K2, with Data Release 3 (third paper). [alphaxiv.org/abs/2612.marion-survey-iii-faint-planets-long-years-k2](https://www.alphaxiv.org/abs/2612.marion-survey-iii-faint-planets-long-years-k2)
+- Peyton, J. 2026d, The Marion Survey IV: planet candidates with long years around stars that K2 watched more than once, with Data Release 4 (fourth paper). [alphaxiv.org/abs/2612.marion-survey-iv-planets-long-years-k2-revisited](https://www.alphaxiv.org/abs/2612.marion-survey-iv-planets-long-years-k2-revisited)
 - Planet Hunters volunteers 2015 to 2018, K2 finds of campaigns 0 to 19. [talk.planethunters.org](https://talk.planethunters.org/boards/BPH0000007)
 - ProtoJeb21 2021, list of K2 planet candidates, April 2021. [forum.kerbalspaceprogram.com](https://forum.kerbalspaceprogram.com/topic/201407-wip-kopernicus-1122-citizen-science-planet-pack/)
 - Rein, H., & Liu, S.-F. 2012, REBOUND. [arXiv:1110.4876](https://arxiv.org/abs/1110.4876)

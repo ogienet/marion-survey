@@ -3,8 +3,8 @@
 **66 planet candidates around 60 stars: 64 around orange and sun-like stars that the K2 mission watched, and two around red dwarfs from TESS.** None of them is confirmed.
 
 - Author: Jason Peyton ([ORCID 0009-0000-3123-2144](https://orcid.org/0009-0000-3123-2144)), Marion Survey, Long Beach, California (ogiebo@gmail.com)
-- Date: December 24, 2026
-- Version: 1.2
+- Date: December 24, 2026, last corrected on December 25, 2026
+- Version: 1.3
 - License: Creative Commons Attribution 4.0 (CC BY 4.0). Use it for anything, and name the source.
 
 ## What to know first
@@ -12,10 +12,18 @@
 1. These are **candidates**. No mass has been measured with a telescope, and no professional astronomer has reviewed the work yet.
 2. A few of them are probably noise, mostly among those with thin evidence. The odds in the tables say how likely a pair of stars or an unseen companion is. They do not include noise.
 3. **Added with Data Release 3:** we now ask for 6.2σ in the raw pixels instead of 5σ. Two candidates of this release lie below that and are the first to doubt: Marion-97 b and Marion-G61 b.
-4. The main list, Marion-78 to Marion-116, holds 44 candidates. 37 of them have radii of 1.6 Earth radii or less, so they may be solid rock. Two more, Marion-98 b and Marion-112 b, measure about 1.5, but they only graze their stars, so that is the middle of a wide range. The list Marion-G42 to Marion-G62 holds 22 candidates around stars where we found only larger ones.
+4. The main list, Marion-78 to Marion-116, holds 44 candidates. 37 of them have radii of 1.6 Earth radii or less, so they may be solid rock. Two more, Marion-98 b and Marion-112 b, measure about 1.5, but they may only graze their stars, so that is the middle of a wide range. The list Marion-G42 to Marion-G62 holds 22 candidates around stars where we found only larger ones.
 5. Numbers go on from Data Release 1 (Marion-1 to Marion-77 and Marion-G1 to Marion-G41). A number is never changed or used again.
-6. The most striking star is K2-116 (Marion-105), 163 light-years away. Three new signals there, next to its known planet, would make four planets smaller than Venus.
+6. The most striking star is K2-116 (Marion-105), 163 light-years away. Three more signals there, next to its known planet, would make four planets smaller than Venus.
 7. 31 more signals that we found stand on none of the usual lists, but others had reported them. They are in `reported_first_by_others.csv`, with credit.
+8. **Eight of the 66 had been seen by volunteers before us**, which we learned only after we had numbered them: Marion-83 b, 84 b, 84 c, 89 b, 89 c, 112 b, G50 b and G55 b. They keep their numbers but do not count as new. The paper names who was first.
+
+## Changes in version 1.3
+
+- `reported_first_by_others.csv`: earlier finders for seven entries, and a name instead of “a volunteer” for two more.
+- `marion_candidates_2.csv`: new notes for seven candidates, most of them on second stars. No measured number changed.
+- `set_aside.csv`: the signal of EPIC 248604454 at 4.141 days has a number now, Marion-83 c in Data Release 4.
+- `../papers/`: version 4 of the paper. Its section “Changes in version 4” lists what was corrected.
 
 ## Changes in version 1.2
 
@@ -65,7 +73,7 @@ No candidate and no number in the tables of candidates changed.
 | `star_radius_sun`, `star_mass_sun`, `star_teff_k` | Star radius and mass (Sun = 1, each with an error of 4%) and temperature in kelvin, from the brightness in the K band and the distance |
 | `period_d`, `t0_bjd_tdb` and their errors | Period in days, and the middle of one transit as a Barycentric Julian Date (TDB) |
 | `transit_length_h`, `depth_ppm` | Length of the transit in hours, and the square of the radius ratio in parts per million, corrected for the light of neighbors. For TESS stars it is the measured depth of the dip. |
-| `planet_radius_earth`, `radius_err_up`, `radius_err_down` | Planet radius (Earth = 1) and its errors. Where `grazing` is yes, the planet only grazes the edge of its star, and the radius is the middle of a wide range: the planet could be much larger, and also somewhat smaller, as the errors say. |
+| `planet_radius_earth`, `radius_err_up`, `radius_err_down` | Planet radius (Earth = 1) and its errors. Where `grazing` is yes, the planet may only graze the edge of its star, and the radius is the middle of a wide range: the planet could be much larger, and also somewhat smaller, as the errors say. |
 | `light_earth` | Light that the planet gets (Earth = 1) |
 | `habitable_zone` | `inside`, `warm edge` or empty, after Kopparapu et al. 2014. It is empty for all candidates of this release. |
 | `transits_measured` | Number of transits with usable light: for K2 stars in the raw pixels (`single_dips.csv` lists them one by one), for the two TESS stars in the light curves of the search |
@@ -85,6 +93,6 @@ Jason Peyton, an amateur astronomer, started the survey and set its goals. Claud
 ## How to cite
 
 - Paper: Peyton, J. 2026, The Marion Survey II: planet candidates around orange and sun-like stars watched by K2, alphaXiv, https://www.alphaxiv.org/abs/2612.marion-survey-ii-orange-and-sun-like-stars-k2
-- Data: Peyton, J. 2026, Marion Survey, Data Release 2: planet candidates around orange and sun-like stars, version 1.2.
+- Data: Peyton, J. 2026, Marion Survey, Data Release 2: planet candidates around orange and sun-like stars, version 1.3.
 
 If you find that one of these signals was reported before December 24, 2026, please write to ogiebo@gmail.com. We will credit whoever was first.

@@ -3,8 +3,8 @@
 **Eight planet candidates around eight stars that the K2 mission watched more than once, most of them with long years, and all the tests behind them.** None of the candidates is confirmed.
 
 - Author: Jason Peyton ([ORCID 0009-0000-3123-2144](https://orcid.org/0009-0000-3123-2144)), Marion Survey, Long Beach, California (ogiebo@gmail.com)
-- Date: December 24, 2026
-- Version: 1.1
+- Date: December 24, 2026, last corrected on December 25, 2026
+- Version: 1.2
 - License: Creative Commons Attribution 4.0 (CC BY 4.0). Use it for anything, and name the source.
 
 ## What to know first
@@ -14,8 +14,16 @@
 3. Three candidates have radii of 1.6 Earth radii or less and may be solid rock (Marion-4 c, 83 c and 133 b). The other five, on the G list, are larger and probably wrapped in gas.
 4. **The year of Marion-G74 b is open.** It rests on two transits, 960.09 days apart. The 53.34 days in the tables are the shortest of 18 possible years. `years_that_remain.csv` lists them with their weights. Marion-G76 c could have twice the year that we give.
 5. Evidence is strong for six candidates and thin for two (Marion-83 c and Marion-G15 c).
-6. Four more planets passed all our checks, but others had seen them or signs of them before. They have no number. `reported_first_by_others.csv` names who was first.
+6. Four more candidates passed our checks, but others had seen them or signs of them before. They have no number. `reported_first_by_others.csv` names who was first. **Two of the eight had been noted before as well**, by the volunteer Dolorous_Edd in October 2016: Marion-133 b, and one dip of Marion-4 c without a year. We learned that only after we had numbered them, so they keep their numbers but do not count as new.
 7. Numbers go on from Data Release 3. A new candidate at a star that already has a number takes the next letter. A number is never changed or used again. The lists end with Marion-133 and Marion-G77.
+
+## Changes in version 1.2
+
+- `reported_first_by_others.csv`: earlier finders for three of the four entries, all of them volunteers.
+- `marion_candidates_4.csv` and `marion_g_candidates_4.csv`: new notes for Marion-133 b and Marion-G74 b.
+- `second_check.csv` and `second_check_two_dips.csv`: three of the eight known signals in the lists are candidates and not planets, and the column `planted` says so now.
+- `../candidates.csv`: the new notes of all four releases. No measured number changed.
+- `../papers/`: version 3 of the paper, with a title that says “candidates”. Its section “Changes in version 3” lists what was corrected.
 
 ## Changes in version 1.1
 
@@ -32,7 +40,7 @@ No candidate of this release changed.
 | `marion_candidates_4.csv` | The main list, one row per candidate |
 | `marion_g_candidates_4.csv` | The larger candidates, with the same columns |
 | `../candidates.csv` | All 227 candidates of the four releases in one table. The column `weak_in_own_pixels` marks the 13 to doubt first. |
-| `next_transits_2027.csv` | The next transits of the eight candidates and of the four planets without a number from January 1, 2027, at Earth in UTC, with uncertainties. Where the year is open, they hold only for the year in the table. |
+| `next_transits_2027.csv` | The next transits of the eight candidates and of the four candidates without a number from January 1, 2027, at Earth in UTC, with uncertainties. Where the year is open, they hold only for the year in the table. |
 | `single_dips_long_years.csv` | Every single dip of the six candidates with long years and of the outer planet of EPIC 211711685, with its depth and error in our own light, in EVEREST and in K2SFF |
 | `years_that_remain.csv` | For planets with two dips: every possible year with its weight, with the TESS light and without it |
 | `tess_at_predicted_transits.csv` | What TESS shows at the predicted transits. Its light is too noisy to tell. |
@@ -47,7 +55,7 @@ No candidate of this release changed.
 | `pairs_real_light.csv`, `pairs_upside_down.csv` | Pairs of like dips in two campaigns, in the real light and in the light turned upside down |
 | `clocks_from_single_dips.csv` | The 102 stars whose single dips fit a clock, most of them stars with known planets |
 | `fake_planets_three_dips.csv`, `fake_planets_pairs.csv` | The fake planets that we put into the light, and whether the two searches found them |
-| `reported_first_by_others.csv` | Planets that others had seen signs of first, with links |
+| `reported_first_by_others.csv` | Candidates that others had seen signs of first, with links |
 | `set_aside.csv` | 17 signals that failed one of our tests and may still be planets |
 | `../light_curves/` | The light curve of each of the eight stars, one compressed CSV file per star. The three files that begin with `other` belong to stars of Section 8 of the paper: EPIC 211351097, EPIC 212157852 and EPIC 212563850. The outer planet of EPIC 211711685 is in the file of Marion-133. |
 | `../figures/` | The figures of the paper |
@@ -82,7 +90,7 @@ Jason Peyton, an amateur astronomer, started the survey and set its goals. Claud
 
 ## How to cite
 
-- Paper: Peyton, J. 2026, The Marion Survey IV: planets with long years around stars that K2 watched more than once, alphaXiv, https://www.alphaxiv.org/abs/2612.marion-survey-iv-planets-long-years-k2-revisited
-- Data: Peyton, J. 2026, Marion Survey, Data Release 4: planets with long years around stars that K2 watched more than once, version 1.1, https://github.com/ogienet/marion-survey
+- Paper: Peyton, J. 2026, The Marion Survey IV: planet candidates with long years around stars that K2 watched more than once, alphaXiv, https://www.alphaxiv.org/abs/2612.marion-survey-iv-planets-long-years-k2-revisited
+- Data: Peyton, J. 2026, Marion Survey, Data Release 4: planet candidates with long years around stars that K2 watched more than once, version 1.2, https://github.com/ogienet/marion-survey
 
 If you find that one of these signals was reported before December 24, 2026, please write to ogiebo@gmail.com. We will credit whoever was first.
