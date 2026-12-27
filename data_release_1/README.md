@@ -3,8 +3,8 @@
 **126 planet candidates around 113 red dwarfs, found in public light from TESS, K2 and Kepler.** None of them is confirmed.
 
 - Author: Jason Peyton ([ORCID 0009-0000-3123-2144](https://orcid.org/0009-0000-3123-2144)), Marion Survey, Long Beach, California (ogiebo@gmail.com)
-- Date: December 24, 2026, last corrected on December 25, 2026
-- Version: 1.3
+- Date: December 24, 2026, last corrected on December 26, 2026
+- Version: 1.4
 - License: Creative Commons Attribution 4.0 (CC BY 4.0). Use it for anything, and name the source.
 
 ## What to know first
@@ -14,7 +14,15 @@
 3. **Added with Data Release 3:** a later noise test showed that 5σ in the raw K2 pixels is not a safe limit for red dwarfs. We now ask for 6.2σ. Eleven K2 candidates of this release lie below that and are the first to doubt: Marion-46 b, 49 b, 59 b, 67 b, 68 c, 69 c, 73 b, 76 b, G29 c, G33 b and G41 b.
 4. The main list, Marion-1 to Marion-77, holds 84 candidates. 62 of them have radii of 1.6 Earth radii or less, so they may be solid rock. For one of these, Marion-62 b, the radius is the middle of a wide range, because the planet may only graze its star. The list Marion-G1 to Marion-G41 holds 42 candidates that are probably too large for that.
 5. A number is never changed or used again. Marion-10 b, 11, 50, 52, 75 and G21 are missing because others had listed those signals first. They are in `reported_first_by_others.csv`, with credit.
-6. **Nine of the 126 had been seen by others before us**, which we learned only after we had numbered them: Marion-10 c, 56 b, 57 b, 72 b, G10 b, G11 b, G12 b, G14 b and G38 b. They keep their numbers but do not count as new. The paper names who was first.
+6. **Nine of the 126 had been seen by others before us**, which we learned only after we had numbered them: Marion-10 c, 56 b, 57 b, 72 b, G10 b, G11 b, G12 b, G14 b and G38 b. They keep their numbers but do not count as new. The paper names who was first. Marion-22 b is open: a large telescope had looked at its star before us, so somebody may have seen its dips. It does not count as new either.
+
+## Changes in version 1.4
+
+- `marion_candidates.csv`: new notes for six candidates. This list ends at 1.85 Earth radii. In the smaller circle of the pixel test Marion-19 b, 25 b and 43 b would be larger than that, and in the wider one Marion-32 b would, but none of them in both. (Marion-37 b would in both, but its star is too restless for this test.) The stars of Marion-28 and 35 are on the list of Kostov et al. (2025) of stars with dips. No measured number changed.
+- `open_signals.csv`: volunteers had posted EPIC 211407435 and EPIC 215819745 before us. EPIC 235125598 is open, because others had looked at its star with telescopes.
+- `reported_first_by_others.csv`: zoo3hans was the first with the signal of EPIC 246851148. The credit to a second finder belonged to another signal of that star.
+- `../data_release_2/tess_light_of_flagged_stars.csv` is new. It holds our search for deep dips in NASA's light of Marion-28 and 35. We found none that repeat.
+- `../papers/`: version 4 of the paper. Its section “Changes in version 4” lists what was corrected.
 
 ## Changes in version 1.3
 
@@ -106,6 +114,6 @@ Jason Peyton, an amateur astronomer, started the survey and set its goals. Claud
 ## How to cite
 
 - Paper: Peyton, J. 2026, The Marion Survey: rocky planet candidates around red dwarfs, alphaXiv, https://www.alphaxiv.org/abs/2612.marion-survey-rocky-planet-candidates
-- Data: Peyton, J. 2026, Marion Survey, Data Release 1: planet candidates around red dwarfs, version 1.3.
+- Data: Peyton, J. 2026, Marion Survey, Data Release 1: planet candidates around red dwarfs, version 1.4.
 
 If you find that one of these signals was reported before December 24, 2026, please write to ogiebo@gmail.com. We will credit whoever was first.

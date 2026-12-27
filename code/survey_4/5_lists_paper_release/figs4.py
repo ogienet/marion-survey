@@ -62,7 +62,7 @@ def map4(fn,dpi=200):
     for nm,s,R in (('Venus',1.91,.95),('Earth',1.,1.)): az.plot(s,R,'*',ms=9,color=RED,mew=0,zorder=5); az.annotate(nm,(s,R),(0,-11),textcoords='offset points',ha='center',color=RED,fontsize=8)
     az.text(np.sqrt(b*c_),2.83,'Habitable zone',ha='center',va='top',color='#2E6B34',fontsize=8)
     k_=dict(marker='o',ls='',ms=5,mew=1,mec='#555555'); hd=[plt.Line2D([],[],marker='o',ls='',ms=5,color=BLUE),plt.Line2D([],[],marker='s',ls='',ms=5,color=BROWN),plt.Line2D([],[],mfc='#555555',**k_),plt.Line2D([],[],mfc='white',**k_),plt.Line2D([],[],marker='o',ls='',ms=3.2,mfc='#BDBDBD',mec='none'),plt.Line2D([],[],marker='o',ls='',ms=4.4,mfc='#9DB8D2',mec=BLUE,mew=.6),plt.Line2D([],[],marker='D',ls='',ms=3.2,mfc='#8E8E8E',mec='none')]
-    fig.legend(hd,['new, main list','new, Marion-G','strong evidence','thin','papers I to III (left)','papers I to III (right)','known planets'],loc='outside lower center',ncols=4,frameon=False,handletextpad=.25,columnspacing=1.2); done(fig,fn,dpi)
+    fig.legend(hd,['this paper, main list','this paper, Marion-G','strong evidence','thin','papers I to III (left)','papers I to III (right)','known planets'],loc='outside lower center',ncols=4,frameon=False,handletextpad=.25,columnspacing=1.2); done(fig,fn,dpi)
 def point(e,c,tc,hw):
     """raw light and pointing around one dip, from the K2 pixel file"""
     b=KL.get(KL.u_tp(e,c)); b=gzip.decompress(b) if b[:2]==b'\x1f\x8b' else b; d=pf.open(io.BytesIO(b))[1].data; t=d['TIME']+0.; tot=np.nansum(d['FLUX'].reshape(len(t),-1),1); ok=(np.abs(t-tc)<hw/24)&np.isfinite(tot)&(tot>0)

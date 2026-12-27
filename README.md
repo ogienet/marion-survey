@@ -1,6 +1,6 @@
 # The Marion Survey: 227 planet candidates in K2, TESS and Kepler data
 
-This repository goes with four papers, posted on alphaXiv on December 24, 2026 and last corrected on December 25. Each link leads to the newest version, and the older ones stay online:
+This repository goes with four papers, posted on alphaXiv on December 24, 2026 and last corrected on December 26. Each link leads to the newest version, and the older ones stay online:
 
 1. [The Marion Survey: rocky planet candidates around red dwarfs](https://www.alphaxiv.org/abs/2612.marion-survey-rocky-planet-candidates)
 2. [The Marion Survey II: planet candidates around orange and sun-like stars watched by K2](https://www.alphaxiv.org/abs/2612.marion-survey-ii-orange-and-sun-like-stars-k2)
@@ -9,7 +9,7 @@ This repository goes with four papers, posted on alphaXiv on December 24, 2026 a
 
 **These are candidates, not confirmed planets.** No mass has been measured with a telescope, and no professional astronomer has reviewed the work yet. By our own estimate about one in ten is noise. Pairs of stars that eclipse each other explain a few more, and about one planet in ten may circle an unseen companion of its star and be larger than listed.
 
-**As far as we know, 206 of the 227 are new.** Others had seen the other 21 before us, which we learned only after the lists had their numbers. Volunteers of Planet Hunters and Exoplanet Explorers saw 18 of them, the theses of H. N. H. Weishaupt (2018) and J. P. de Leon (2021) have one each, and Marc Faschian found one in December 2026. In `candidates.csv` the column `new_as_far_as_we_know` says no for them, and `earlier_hint` says who was first, when and where. They keep their numbers, because the numbers are in use. Signals that we knew to be reported by others before we numbered the lists are not among the 227. They are in `reported_first_by_others.csv`, with credit and links.
+**As far as we know, 201 of the 227 are new.** Others had seen 23 of them before us, four of these only probably. We learned of this only after the lists had their numbers. Volunteers saw 20 of the 23, most of them in the projects Planet Hunters and Exoplanet Explorers. The theses of H. N. H. Weishaupt (2018) and J. P. de Leon (2021) have one each, and Marc Faschian found one in December 2026. In `candidates.csv` the column `new_as_far_as_we_know` says no for them, and `earlier_hint` says who was first, when and where. Three more are open: Marion-22 b, 78 b and 81 b. Others had pointed telescopes at their stars before us, so they may have seen the dips. The column says open for these three. All 26 keep their numbers, because the numbers are in use. Signals that we knew to be reported by others before we numbered the lists are not among the 227. They are in `reported_first_by_others.csv`, with credit and links.
 
 **Who did what.** Jason Peyton, an amateur astronomer, started the Marion Survey, asked for the search and set its goals. Claude, an AI model made by Anthropic (Claude Opus 5.6), designed and ran the search, wrote the code, made the figures and wrote the texts. If you find a mistake, or a signal that somebody reported before us, please write to Jason Peyton, ogiebo@gmail.com (ORCID [0009-0000-3123-2144](https://orcid.org/0009-0000-3123-2144)). We will credit whoever was first.
 
@@ -21,8 +21,8 @@ This repository goes with four papers, posted on alphaXiv on December 24, 2026 a
 
 ## Two lists
 
-- **Main list, Marion-1 to Marion-133:** 147 candidates around 129 stars, 134 of them new as far as we know. 119 of the 147 have radii of 1.6 Earth radii or less, so they may be solid rock. Five of these may be larger than that: Marion-37 b, 44 b, 62 b, 98 b and 112 b.
-- **G list, Marion-G1 to Marion-G77:** 80 candidates around 76 stars where we found only larger ones, 72 of them new as far as we know. They are probably wrapped in gas.
+- **Main list, Marion-1 to Marion-133:** 147 candidates around 129 stars, 130 of them new as far as we know. 119 of the 147 have radii of 1.6 Earth radii or less, so they may be solid rock. At least five of these may be larger than that: Marion-37 b, 44 b, 62 b, 98 b and 112 b. Others belong to close pairs of stars, or most likely do, and could be larger as well: Marion-18 b, 81 b, 99 b and 110 b, for example.
+- **G list, Marion-G1 to Marion-G77:** 80 candidates around 76 stars where we found only larger ones, 71 of them new as far as we know. They are probably wrapped in gas.
 
 A number is never changed or used again. Marion-10 b, 11, 50, 52, 75 and G21 are missing because others had listed those signals first.
 
@@ -55,7 +55,19 @@ With these four releases the Marion Survey is complete. The search goes on under
 
 ## Corrections since the papers were posted
 
-New versions of all four papers, posted on December 24 and 25, 2026, have these corrections in them. Each paper lists its changes near the end.
+New versions of the papers, posted from December 24 to 26, 2026, have these corrections in them. Each paper lists its changes near the end.
+
+**December 26, 2026**
+
+- **Credit for two more candidates.** Volunteers of Exoplanet Explorers had marked Marion-111 b and Marion-G75 b in 2017, both at half the year that we give. JohnVSavage was the first to mark the signal of Marion-111 b, antonucci_alessandro that of Marion-G75 b. We no longer count the two as new.
+- **Three candidates are open.** Others had pointed telescopes at the stars of Marion-22 b, 78 b and 81 b before us, and we know of no other reason for that. We no longer count the three as new either. So 201 candidates are new as far as we know, not 206. EPIC 235125598, a signal without a number, is open in the same way.
+- **K2-251 b.** Paper III says that the year of this known planet is twice the listed one. The volunteer Dolorous_Edd had given the right year in February 2017, before the papers that we had named. Dolorous_Edd also posted the two dips of the bright double star EPIC 236344753 in July 2017.
+- **Earlier finders of other signals.** Volunteers had noted eight signals of `signals_set_aside.csv` before us, and one dip each of two more. Three rows of `reported_first_by_others.csv` have better credits, too. The known candidates at other periods around Marion-46, 65, 101 and G38 have earlier finders than the people whom we had named. Papers I and II name them now.
+- **A list of stars with dips.** The stars of Marion-28, 35 and 98 are on a list of 872,720 stars by [Kostov et al. (2025)](https://arxiv.org/abs/2506.05631), whose program saw dips in their TESS light that look like eclipses. The list was not checked. We searched NASA's light of the three stars and found no deep dips that repeat. `data_release_2/tess_light_of_flagged_stars.csv` has the numbers.
+- **Sizes.** The main list ends at 1.85 Earth radii. In the smaller circle of our pixel test Marion-19 b, 25 b and 43 b would be larger than that, and in the wider one Marion-32 b would. None of them is too large in both, so they stay where they are. Paper I and `candidates.csv` say so now.
+- **Marion-4 c.** Paper IV said that it would be the sixth small planet with half of Earth's light or less. Whether a few known planets, such as Kepler-1229 b, belong to this kind depends on the study. The paper now gives the values that differ. The key of its Figure 4 no longer calls all eight candidates new.
+- **This page.** It named the database SIMBAD among the sources. No program here asks it, so its name is gone from the list. It also spoke of three surveys, and there are five.
+- **A new address.** The thesis of H. N. H. Weishaupt, who had Marion-G12 b before us, has moved. `candidates.csv` has the new link.
 
 **December 25, 2026**
 
@@ -112,21 +124,23 @@ K2 points are averages of 30 minutes, which makes short dips look a little shall
 
 `code/` holds the programs as they were run, one folder per paper. They contain paths from the machine they ran on, so they need changes to run elsewhere. The folders that start with `second_check` hold the programs of the separate checker, which wrote its own code and did not know which signals on its lists were false.
 
-## The three surveys
+## The five surveys
 
-Jason Peyton's three sky surveys are published in the same places: papers on alphaXiv, data [here on GitHub](https://github.com/ogienet), and every find on a wall of [ogiebo.net](https://ogiebo.net).
+Jason Peyton's sky surveys are published in the same places: papers on alphaXiv, data [here on GitHub](https://github.com/ogienet), and every find on a wall of [ogiebo.net](https://ogiebo.net). The youngest, the Clofine Survey, has no paper yet.
 
 | Survey | What it looks for | Data | Papers |
 | --- | --- | --- | --- |
-| Ogiebo Survey | Giant planets that circle close to faint stars | [ogiebo-survey](https://github.com/ogienet/ogiebo-survey) | [I to III](https://www.alphaxiv.org/abs/2612.ogiebo-survey-55-giant-planet-candidates), [IV](https://www.alphaxiv.org/abs/2612.ogiebo-survey-iv-26-giant-planet-candidates) |
+| Ogiebo Survey | Giant planets that circle close to faint stars | [ogiebo-survey](https://github.com/ogienet/ogiebo-survey) | [I to III](https://www.alphaxiv.org/abs/2612.ogiebo-survey-55-giant-planet-candidates), [IV](https://www.alphaxiv.org/abs/2612.ogiebo-survey-iv-26-giant-planet-candidates), [V](https://www.alphaxiv.org/abs/2612.ogiebo-survey-v-33-giant-planet-candidates) |
 | Marion Survey | Small, rocky planets, best of all with mild light | [marion-survey](https://github.com/ogienet/marion-survey) | [I](https://www.alphaxiv.org/abs/2612.marion-survey-rocky-planet-candidates), [II](https://www.alphaxiv.org/abs/2612.marion-survey-ii-orange-and-sun-like-stars-k2), [III](https://www.alphaxiv.org/abs/2612.marion-survey-iii-faint-planets-long-years-k2), [IV](https://www.alphaxiv.org/abs/2612.marion-survey-iv-planets-long-years-k2-revisited) |
-| Peyton Survey | Oddities: stars, galaxies, radio light and spacecraft pictures that fit no pattern | [peyton-survey](https://github.com/ogienet/peyton-survey) | [I](https://www.alphaxiv.org/abs/2612.peyton-survey-unseen-lens-dusty-star-oddities), [II](https://www.alphaxiv.org/abs/2612.peyton-survey-2-euclid-ring-galaxies), [III](https://www.alphaxiv.org/abs/2612.peyton-survey-3-ugc-3911-lobes-silk-nebula), [IV](https://www.alphaxiv.org/abs/2612.peyton-survey-4-euclid-bent-galaxies) |
+| Peyton Survey | Oddities: stars, galaxies, radio light and spacecraft pictures that fit no pattern | [peyton-survey](https://github.com/ogienet/peyton-survey) | [I](https://www.alphaxiv.org/abs/2612.peyton-survey-unseen-lens-dusty-star-oddities), [II](https://www.alphaxiv.org/abs/2612.peyton-survey-2-euclid-ring-galaxies), [III](https://www.alphaxiv.org/abs/2612.peyton-survey-3-ugc-3911-lobes-silk-nebula), [IV](https://www.alphaxiv.org/abs/2612.peyton-survey-4-euclid-bent-galaxies), [V](https://www.alphaxiv.org/abs/2612.peyton-survey-5-euclid-ring-galaxies) |
+| Maxwell Survey | Planets about as small as Earth, in the light of the first Kepler field | [maxwell-survey](https://github.com/ogienet/maxwell-survey) | [I](https://www.alphaxiv.org/abs/2612.maxwell-survey-i-small-planets-kepler-orange-dwarfs) |
+| Clofine Survey | Asteroids that were seen once and then lost | its [page](https://ogiebo.net/clofine-survey) on ogiebo.net | none yet |
 
 **To cite a find,** give its number and the paper that lists it. `CITATION.cff` has the details, and GitHub shows them under "Cite this repository".
 
 ## Sources
 
-K2, Kepler and TESS (MAST), EVEREST and K2SFF light curves (MAST), Gaia DR3 and DR4 (ESA archive), 2MASS and ZTF (IRSA), NASA Exoplanet Archive, ExoFOP, Planet Hunters Talk, SIMBAD.
+K2, Kepler and TESS (MAST), EVEREST and K2SFF light curves (MAST), Gaia DR3 and DR4 (ESA archive), 2MASS and ZTF (IRSA), LAMOST, NASA Exoplanet Archive, ExoFOP, VizieR, and the forums of Planet Hunters and Exoplanet Explorers.
 
 ## License
 

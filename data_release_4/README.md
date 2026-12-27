@@ -3,8 +3,8 @@
 **Eight planet candidates around eight stars that the K2 mission watched more than once, most of them with long years, and all the tests behind them.** None of the candidates is confirmed.
 
 - Author: Jason Peyton ([ORCID 0009-0000-3123-2144](https://orcid.org/0009-0000-3123-2144)), Marion Survey, Long Beach, California (ogiebo@gmail.com)
-- Date: December 24, 2026, last corrected on December 25, 2026
-- Version: 1.2
+- Date: December 24, 2026, last corrected on December 26, 2026
+- Version: 1.3
 - License: Creative Commons Attribution 4.0 (CC BY 4.0). Use it for anything, and name the source.
 
 ## What to know first
@@ -14,8 +14,16 @@
 3. Three candidates have radii of 1.6 Earth radii or less and may be solid rock (Marion-4 c, 83 c and 133 b). The other five, on the G list, are larger and probably wrapped in gas.
 4. **The year of Marion-G74 b is open.** It rests on two transits, 960.09 days apart. The 53.34 days in the tables are the shortest of 18 possible years. `years_that_remain.csv` lists them with their weights. Marion-G76 c could have twice the year that we give.
 5. Evidence is strong for six candidates and thin for two (Marion-83 c and Marion-G15 c).
-6. Four more candidates passed our checks, but others had seen them or signs of them before. They have no number. `reported_first_by_others.csv` names who was first. **Two of the eight had been noted before as well**, by the volunteer Dolorous_Edd in October 2016: Marion-133 b, and one dip of Marion-4 c without a year. We learned that only after we had numbered them, so they keep their numbers but do not count as new.
+6. Four more candidates passed our checks, but others had seen them or signs of them before. They have no number. `reported_first_by_others.csv` names who was first. **Three of the eight had been noted before as well.** The volunteer Dolorous_Edd had Marion-133 b, with 49.56 days, and one dip of Marion-4 c in October 2016. The volunteer antonucci_alessandro marked Marion-G75 b in June 2017, at half its year. We learned that only after we had numbered them, so they keep their numbers but do not count as new.
 7. Numbers go on from Data Release 3. A new candidate at a star that already has a number takes the next letter. A number is never changed or used again. The lists end with Marion-133 and Marion-G77.
+
+## Changes in version 1.3
+
+- `marion_g_candidates_4.csv`: a new note for Marion-G75 b, which a volunteer had marked before us. No measured number changed.
+- `set_aside.csv`: the volunteer zoo3hans had noted one dip of EPIC 211754117 in 2016.
+- `../candidates.csv`: the new notes of Data Releases 1, 2 and 4. The last column says open for Marion-22 b, 78 b and 81 b. No measured number changed.
+- `../figures/paper_4_figure_4_radius_and_light.png`: the key no longer calls all eight candidates new.
+- `../papers/`: version 4 of the paper. Its section “Changes in version 4” lists what was corrected.
 
 ## Changes in version 1.2
 
@@ -91,6 +99,6 @@ Jason Peyton, an amateur astronomer, started the survey and set its goals. Claud
 ## How to cite
 
 - Paper: Peyton, J. 2026, The Marion Survey IV: planet candidates with long years around stars that K2 watched more than once, alphaXiv, https://www.alphaxiv.org/abs/2612.marion-survey-iv-planets-long-years-k2-revisited
-- Data: Peyton, J. 2026, Marion Survey, Data Release 4: planet candidates with long years around stars that K2 watched more than once, version 1.2, https://github.com/ogienet/marion-survey
+- Data: Peyton, J. 2026, Marion Survey, Data Release 4: planet candidates with long years around stars that K2 watched more than once, version 1.3, https://github.com/ogienet/marion-survey
 
 If you find that one of these signals was reported before December 24, 2026, please write to ogiebo@gmail.com. We will credit whoever was first.

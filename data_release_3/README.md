@@ -3,8 +3,8 @@
 **27 planet candidates around 27 stars that the K2 mission watched, with a test of what noise looks like and a search for planets with long years.** None of the candidates is confirmed.
 
 - Author: Jason Peyton ([ORCID 0009-0000-3123-2144](https://orcid.org/0009-0000-3123-2144)), Marion Survey, Long Beach, California (ogiebo@gmail.com)
-- Date: December 24, 2026, last corrected on December 25, 2026
-- Version: 1.4
+- Date: December 24, 2026, last corrected on December 26, 2026
+- Version: 1.5
 - License: Creative Commons Attribution 4.0 (CC BY 4.0). Use it for anything, and name the source.
 
 ## What to know first
@@ -16,6 +16,13 @@
 5. Numbers go on from Data Release 2 (Marion-116 and Marion-G62). A number is never changed or used again.
 6. Four more signals that we found had been reported by others. They are in `reported_first_by_others.csv`, with credit. **Two of the 27 had been seen before as well**, by the volunteer Vidar87 in 2017: Marion-128 b and Marion-G69 b. They keep their numbers but do not count as new.
 7. **For Data Releases 1 and 2:** the noise test in this release shows that our old limit of 5σ in the raw pixels was too low for red dwarfs. Thirteen K2 candidates of the first two releases lie below the new limit of 6.2σ: Marion-46 b, 49 b, 59 b, 67 b, 68 c, 69 c, 73 b, 76 b, 97 b, and Marion-G29 c, G33 b, G41 b and G61 b. All carry thin evidence already. Doubt these first.
+
+## Changes in version 1.5
+
+- `set_aside.csv`: the volunteer ajamyajax had called EPIC 234541521 a possible pair of stars in 2017.
+- `../papers/`: version 5 of the paper. The volunteer Dolorous_Edd had the right year of K2-251 b and the dips of EPIC 236344753 in 2017, and the paper says so now. Its section “Changes in version 5” lists what was corrected.
+
+No candidate and no number changed.
 
 ## Changes in version 1.4
 
@@ -104,6 +111,6 @@ Jason Peyton, an amateur astronomer, started the survey and set its goals. Claud
 ## How to cite
 
 - Paper: Peyton, J. 2026, The Marion Survey III: faint planet candidates of red dwarfs and candidates with long years in the light of K2, alphaXiv, https://www.alphaxiv.org/abs/2612.marion-survey-iii-faint-planets-long-years-k2
-- Data: Peyton, J. 2026, Marion Survey, Data Release 3: faint planet candidates of red dwarfs and candidates with long years in the light of K2, version 1.4.
+- Data: Peyton, J. 2026, Marion Survey, Data Release 3: faint planet candidates of red dwarfs and candidates with long years in the light of K2, version 1.5.
 
 If you find that one of these signals was reported before December 24, 2026, please write to ogiebo@gmail.com. We will credit whoever was first.

@@ -1,14 +1,14 @@
 # The Marion Survey III: faint planet candidates of red dwarfs and candidates with long years in the light of K2
 
-Version 4, December 25, 2026 · Jason Peyton (ORCID [0009-0000-3123-2144](https://orcid.org/0009-0000-3123-2144))
+Version 5, December 26, 2026 · Jason Peyton (ORCID [0009-0000-3123-2144](https://orcid.org/0009-0000-3123-2144))
 
 Marion Survey, Long Beach, California · ogiebo@gmail.com
 
-This version corrects the first three, posted on December 24. The candidates are the same, and the title now calls them candidates. A volunteer had seen two of them before us, and this version says so. A list near the end says what changed.
+This version corrects the first four, posted on December 24 and 25. The candidates are the same. The volunteer Dolorous_Edd had the right year of K2-251 b and the dips of a bright double star long before us, and this version says so. Lists near the end say what changed.
 
 ## Abstract
 
-We report 27 planet candidates around 27 stars, 25 of them new as far as we know. They come from the light that the Kepler space telescope recorded during its K2 mission. This third paper of the Marion Survey goes where the first two did not. It tests 62 faint signals of red dwarfs that the first paper had set aside, and it looks for planets whose years are so long that K2 saw them cross their star only twice. We also measured 78 signals that must be noise, because the search had found them in light turned upside down. Thirteen of them pass the limit that the first two papers had set for our own measurement of the raw pixels, so we raise that limit here. Of the candidates, 15 have radii of 1.6 Earth radii or less and may be solid rock. Two larger ones get about as much light as Earth. Marion-G68 b has 2.2 Earth radii, a year of 59.7 days and 78% of Earth’s light, but K2 recorded only two of its transits. Marion-G73 b has 2.4 Earth radii, a year of 21.5 days and as much light as Earth. Both circle red dwarfs and are probably wrapped in gas. A separate instance of the AI model that ran the search checked every candidate without knowing which entries of its lists were false. It turned down all 18 false ones. It also noticed that the listed year of a known planet, K2-251 b, is half of the true one. None of the candidates is confirmed.
+We report 27 planet candidates around 27 stars, 25 of them new as far as we know. They come from the light that the Kepler space telescope recorded during its K2 mission. This third paper of the Marion Survey goes where the first two did not. It tests 62 faint signals of red dwarfs that the first paper had set aside, and it looks for planets whose years are so long that K2 saw them cross their star only twice. We also measured 78 signals that must be noise, because the search had found them in light turned upside down. Thirteen of them pass the limit that the first two papers had set for our own measurement of the raw pixels, so we raise that limit here. Of the candidates, 15 have radii of 1.6 Earth radii or less and may be solid rock. Two larger ones get about as much light as Earth. Marion-G68 b has 2.2 Earth radii, a year of 59.7 days and 78% of Earth’s light, but K2 recorded only two of its transits. Marion-G73 b has 2.4 Earth radii, a year of 21.5 days and as much light as Earth. Both circle red dwarfs and are probably wrapped in gas. A separate instance of the AI model that ran the search checked every candidate without knowing which entries of its lists were false. It turned down all 18 false ones. It also noticed that the listed year of a known planet, K2-251 b, is half of the true one, which the volunteer Dolorous_Edd had given in 2017. None of the candidates is confirmed.
 
 ## 1. Introduction
 
@@ -172,7 +172,7 @@ Tables 3 and 4 list all 27 candidates. Fifteen have radii of 1.6 Earth radii or 
 - **Marion-G63 b** is the only candidate of this paper with strong evidence.
 - **Marion-G64 b** has a star with another candidate, at 5.74 days ([del Ser et al. 2022](https://arxiv.org/abs/2210.10805)). In our light the first dip is 0.131% ± 0.008% deep and the second 0.077% ± 0.008%, on the scale of Table 4, and the thrusters fired during the second. The second check found the two alike.
 - **Marion-G65 b** has two dips that differ in our own light, 0.079% and 0.128% deep on the scale of Table 4, with an error of 0.010% each. That is a difference of 3.6σ. In EVEREST they are 0.097% and 0.122% deep, a difference of only 1.7σ, so we leave the grade at fair.
-- **Marion-G66 b** would be the second planet of K2-248, whose planet b has a year of 7.17 days ([zoo3hans, who credits Ivan, October 2016](https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001id0/#580cba9fd55a0c3f9d0000ca); Livingston et al. 2018). The thrusters fired at the start of both dips.
+- **Marion-G66 b** would be the second planet of K2-248, whose planet b has a year of 7.17 days ([zoo3hans, who credits Dolorous_Edd, October 2016](https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001id0/#580cba9fd55a0c3f9d0000ca); Livingston et al. 2018). The thrusters fired at the start of both dips.
 - **Marion-G67 b** comes from campaign 0, the test run of the mission. We found it by its two dips of May 7 and May 26, 2014. K2 has no light from March 27 to April 20, so the two transits before May are lost. But it also watched the star on March 12, before the telescope pointed steadily, and there is a third dip. EVEREST shows it at 7σ, with a depth of 0.08% ± 0.01% against 0.09% to 0.12% in May, depending on the method. In our own measurement of the raw pixels it reaches 4σ, with 0.12% ± 0.03% against 0.14% and 0.15%. With all three dips the year is 18.670 days. The earlier versions had 18.653 days, from the two dips of May in our own light.
 - **Marion-G69 b** and **G71 b** may only graze their stars.
 
@@ -188,7 +188,7 @@ Tables 3 and 4 list all 27 candidates. Fifteen have radii of 1.6 Earth radii or 
 
 **Figure 4.** Single transits of the six candidates that we found by two transits and of three others with mild temperatures. The third transit of Marion-G67 b, on March 12, 2014, is not shown. Black points are our own light, blue circles EVEREST. The red line is the transit that was fitted to all transits of the planet together. Each panel gives the date.
 
-**A bright double star with two dips.** EPIC 236344753 (TIC 83168309) is a star of magnitude 10.3 in the Kepler band, about 310 light-years away. Gaia splits it into two orange dwarfs of similar brightness. They lie 1.89″ apart, about 180 times the distance from Earth to the Sun, and move together. K2 recorded two dips of 0.047%, each 4.6 hours long, on October 7 and November 10, 2016, 33.84 days apart (Figure 5). Half way between them the light is steady. The image of so bright a star overflows, so our own aperture loses most of each dip, as it did for K2-116 in the second paper. The second checker got the star on a separate list of four bright stars and added up whole columns of pixels instead. It measured the two dips together at 20σ, ruled out every shorter fraction of the time between them, and placed the lost light on the brighter star, at about 4σ against the fainter one. If one planet makes both dips, it has about 2.4 Earth radii and gets about ten times as much light as Earth. We give it no name of ours, because other teams were on its track long before us. [ExoFOP](https://exofop.ipac.caltech.edu/tess/target.php?id=83168309) shows a spectrum of July 2017 and sharp images of April 2018, but no result, and we found none published. TESS watched the star in one sector, in April 2025. Its light is too unsteady there for so small a dip, and gaps cover about half of the time in which the dip could have come.
+**A bright double star with two dips.** EPIC 236344753 (TIC 83168309) is a star of magnitude 10.3 in the Kepler band, about 310 light-years away. Gaia splits it into two orange dwarfs of similar brightness. They lie 1.89″ apart, about 180 times the distance from Earth to the Sun, and move together. K2 recorded two dips of 0.047%, each 4.6 hours long, on October 7 and November 10, 2016, 33.84 days apart (Figure 5). Half way between them the light is steady. The image of so bright a star overflows, so our own aperture loses most of each dip, as it did for K2-116 in the second paper. The second checker got the star on a separate list of four bright stars and added up whole columns of pixels instead. It measured the two dips together at 20σ, ruled out every shorter fraction of the time between them, and placed the lost light on the brighter star, at about 4σ against the fainter one. If one planet makes both dips, it has about 2.4 Earth radii and gets about ten times as much light as Earth. We give it no name of ours, because others were on its track long before us. The volunteer Dolorous_Edd posted it on [July 4, 2017](https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001idt/#595b54ae61ec36008c0000d7), with a year of 33.825 days. [ExoFOP](https://exofop.ipac.caltech.edu/tess/target.php?id=83168309) shows a spectrum of July 2017 and sharp images of April 2018, but no result, and we found none published. TESS watched the star in one sector, in April 2025. Its light is too unsteady there for so small a dip, and gaps cover about half of the time in which the dip could have come.
 
 ![Two dips of the bright double star EPIC 236344753](../../figures/paper_3_figure_5_bright_double_star.png){width=6.6in}
 
@@ -212,7 +212,7 @@ Tables 3 and 4 list all 27 candidates. Fifteen have radii of 1.6 Earth radii or 
 
 K2-251 (EPIC 228758778) is a red dwarf about 480 light-years away. Livingston et al. ([2018](https://arxiv.org/abs/1806.11504)) validated its planet with a year of 9.301 days. The [NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu/overview/K2-251) lists this value. We had put the planet on a list for the second check with that year, and the checker turned it down, because every other dip is missing.
 
-Figure 6 shows the light at the dates of the listed year. At four dates, each 18.60 days after the last, the star dims by 0.19%. On the two dates in between that K2 recorded, the light does not dim (−0.005% ± 0.019%). One more date falls into the gap of the campaign. Dattilo et al. (2019) list a signal of this star at 18.597 days, without a remark on the difference.
+Figure 6 shows the light at the dates of the listed year. At four dates, each 18.60 days after the last, the star dims by 0.19%. On the two dates in between that K2 recorded, the light does not dim (−0.005% ± 0.019%). One more date falls into the gap of the campaign. Dattilo et al. (2019) list a signal of this star at 18.597 days, without a remark on the difference. The volunteer Dolorous_Edd had the right year before either paper came out, with 18.583 days [on February 1, 2017](https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001id0/#589191897d25c70385000032).
 
 So the year of K2-251 b is 18.597 days. Its radius stays as published, 2.35 Earth radii. But it circles 1.6 times farther out and gets 2.5 times less light than listed, about 3.4 times as much as Earth.
 
@@ -237,7 +237,7 @@ So the year of K2-251 b is 18.597 days. Its radius stays as published, 2.35 Eart
 - Two larger candidates, Marion-G68 b and Marion-G73 b, get about as much light as Earth.
 - A pair of dips is a good sign of a planet with a long year. In the light of 80,110 stars, noise makes only two pairs in which both dips reach 6σ.
 - Noise can look real in two published versions of the light and in a third measurement of the same pixels. Searches of K2 data should test this with light turned upside down.
-- The year of K2-251 b is 18.597 days, twice the listed one.
+- The year of K2-251 b is 18.597 days, twice the listed one. The volunteer Dolorous_Edd had given 18.583 days in February 2017, the earliest report that we know of.
 - With the first two papers, the survey lists 219 candidates around 200 stars. The fourth paper (Peyton 2026d) adds eight. None is confirmed.
 
 ## Use of AI, data and acknowledgments
@@ -247,6 +247,14 @@ So the year of K2-251 b is 18.597 days. Its radius stays as published, 2.35 Eart
 **Data.** Every measurement comes from public archives: MAST for the K2 data, the ESA Gaia archive, and 2MASS. The lists of earlier finds are those of the first two papers and those named in Section 4. A data package, Marion Survey Data Release 3, goes with this paper. It holds the tables, the light curves of every candidate star, every single dip that we measured, the results of the checks, the noise test, the fake planets and the code. It is public, with the packages of the other papers, at [github.com/ogienet/marion-survey](https://github.com/ogienet/marion-survey).
 
 **Acknowledgments.** This work uses data from the Kepler, K2 and TESS missions, which were funded by NASA’s Science Mission Directorate and obtained from the MAST archive at the Space Telescope Science Institute; from the ESA mission Gaia, processed by the Gaia Data Processing and Analysis Consortium; and from the Two Micron All Sky Survey, a joint project of the University of Massachusetts and IPAC/Caltech, funded by NASA and the National Science Foundation. It made use of the NASA/IPAC Infrared Science Archive, the NASA Exoplanet Archive and the Exoplanet Follow-up Observation Program website, all operated by Caltech under contract with NASA. We thank the volunteers of Planet Hunters and Exoplanet Explorers, whose public lists of K2 finds go deeper than most papers. Software: astropy, batman, matplotlib, numba, numpy, pandas, scipy and TRICERATOPS.
+
+## Changes in version 5
+
+- **K2-251 b.** The volunteer Dolorous_Edd gave its right year in February 2017, before the papers that we had named. Section 7 says so now.
+- **The bright double star.** Dolorous_Edd posted its two dips in July 2017 (Section 5).
+- **Other credits.** The volunteer ajamyajax had called EPIC 234541521 of Table 6 a possible pair of stars in 2017. Version 4 said that zoo3hans credits Ivan with the known planet of Marion-G66. That is Dolorous_Edd.
+
+No candidate was added or removed, and no measured number changed.
 
 ## Changes in version 4
 
@@ -303,7 +311,7 @@ Also new are the check against Skydex and Zenodo, the note on two lists that are
 | EPIC 220535987 | 57.44 | – | Two jumps in the light, one of them after a cosmic-ray hit |
 | EPIC 228961884 | 4.87 | – | Two dips of 7% from a listed pair of eclipsing stars |
 | EPIC 229037753 | 25.30 | 2.9 | Doubtful in the second check |
-| EPIC 234541521 | 41.36 | – | Two stars that eclipse each other, as [Wurmser](https://doi.org/10.5281/zenodo.25239103) also noted. A dip of 10.5% lies between the two |
+| EPIC 234541521 | 41.36 | – | Two stars that eclipse each other, as [Wurmser](https://doi.org/10.5281/zenodo.25239103) also noted. The volunteer [ajamyajax](https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001idt/#5967a85661ec360baf00000b) had called it a possible pair on July 13, 2017. A dip of 10.5% lies between the two |
 | EPIC 247192465 | 1.90 | 0.9 | 5.2σ in our own pixels, below the limit |
 | EPIC 247832255 | 21.47 | 1.8 | 5.8σ in our own pixels, below the limit. See Section 6 |
 
