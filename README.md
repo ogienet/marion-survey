@@ -66,7 +66,7 @@ New versions of the papers, posted from December 24 to 26, 2026, have these corr
 - **A list of stars with dips.** The stars of Marion-28, 35 and 98 are on a list of 872,720 stars by [Kostov et al. (2025)](https://arxiv.org/abs/2506.05631), whose program saw dips in their TESS light that look like eclipses. The list was not checked. We searched NASA's light of the three stars and found no deep dips that repeat. `data_release_2/tess_light_of_flagged_stars.csv` has the numbers.
 - **Sizes.** The main list ends at 1.85 Earth radii. In the smaller circle of our pixel test Marion-19 b, 25 b and 43 b would be larger than that, and in the wider one Marion-32 b would. None of them is too large in both, so they stay where they are. Paper I and `candidates.csv` say so now.
 - **Marion-4 c.** Paper IV said that it would be the sixth small planet with half of Earth's light or less. Whether a few known planets, such as Kepler-1229 b, belong to this kind depends on the study. The paper now gives the values that differ. The key of its Figure 4 no longer calls all eight candidates new.
-- **This page.** It named the database SIMBAD among the sources. No program here asks it, so its name is gone from the list. It also spoke of three surveys, and there are five.
+- **This page.** It named the database SIMBAD among the sources. No program here asks it, so its name is gone from the list. It also spoke of three surveys, and there are five. The table of the surveys lacked three papers: VI and VII of the Peyton Survey and the first one of the Clofine Survey.
 - **A new address.** The thesis of H. N. H. Weishaupt, who had Marion-G12 b before us, has moved. `candidates.csv` has the new link.
 
 **December 25, 2026**
@@ -126,15 +126,15 @@ K2 points are averages of 30 minutes, which makes short dips look a little shall
 
 ## The five surveys
 
-Jason Peyton's sky surveys are published in the same places: papers on alphaXiv, data [here on GitHub](https://github.com/ogienet), and every find on a wall of [ogiebo.net](https://ogiebo.net). The youngest, the Clofine Survey, has no paper yet.
+Jason Peyton's sky surveys are published in the same places: papers on alphaXiv, data [here on GitHub](https://github.com/ogienet), and every find on a wall of [ogiebo.net](https://ogiebo.net).
 
 | Survey | What it looks for | Data | Papers |
 | --- | --- | --- | --- |
 | Ogiebo Survey | Giant planets that circle close to faint stars | [ogiebo-survey](https://github.com/ogienet/ogiebo-survey) | [I to III](https://www.alphaxiv.org/abs/2612.ogiebo-survey-55-giant-planet-candidates), [IV](https://www.alphaxiv.org/abs/2612.ogiebo-survey-iv-26-giant-planet-candidates), [V](https://www.alphaxiv.org/abs/2612.ogiebo-survey-v-33-giant-planet-candidates) |
 | Marion Survey | Small, rocky planets, best of all with mild light | [marion-survey](https://github.com/ogienet/marion-survey) | [I](https://www.alphaxiv.org/abs/2612.marion-survey-rocky-planet-candidates), [II](https://www.alphaxiv.org/abs/2612.marion-survey-ii-orange-and-sun-like-stars-k2), [III](https://www.alphaxiv.org/abs/2612.marion-survey-iii-faint-planets-long-years-k2), [IV](https://www.alphaxiv.org/abs/2612.marion-survey-iv-planets-long-years-k2-revisited) |
-| Peyton Survey | Oddities: stars, galaxies, radio light and spacecraft pictures that fit no pattern | [peyton-survey](https://github.com/ogienet/peyton-survey) | [I](https://www.alphaxiv.org/abs/2612.peyton-survey-unseen-lens-dusty-star-oddities), [II](https://www.alphaxiv.org/abs/2612.peyton-survey-2-euclid-ring-galaxies), [III](https://www.alphaxiv.org/abs/2612.peyton-survey-3-ugc-3911-lobes-silk-nebula), [IV](https://www.alphaxiv.org/abs/2612.peyton-survey-4-euclid-bent-galaxies), [V](https://www.alphaxiv.org/abs/2612.peyton-survey-5-euclid-ring-galaxies) |
+| Peyton Survey | Oddities: stars, galaxies, radio light and spacecraft pictures that fit no pattern | [peyton-survey](https://github.com/ogienet/peyton-survey) | [I](https://www.alphaxiv.org/abs/2612.peyton-survey-unseen-lens-dusty-star-oddities), [II](https://www.alphaxiv.org/abs/2612.peyton-survey-2-euclid-ring-galaxies), [III](https://www.alphaxiv.org/abs/2612.peyton-survey-3-ugc-3911-lobes-silk-nebula), [IV](https://www.alphaxiv.org/abs/2612.peyton-survey-4-euclid-bent-galaxies), [V](https://www.alphaxiv.org/abs/2612.peyton-survey-5-euclid-ring-galaxies), [VI](https://www.alphaxiv.org/abs/2612.peyton-survey-6-dim-lobes-steep-radio-clouds), [VII](https://www.alphaxiv.org/abs/2612.peyton-survey-7-roman-strange-galaxies) |
 | Maxwell Survey | Planets about as small as Earth, in the light of the first Kepler field | [maxwell-survey](https://github.com/ogienet/maxwell-survey) | [I](https://www.alphaxiv.org/abs/2612.maxwell-survey-i-small-planets-kepler-orange-dwarfs) |
-| Clofine Survey | Asteroids that were seen once and then lost | its [page](https://ogiebo.net/clofine-survey) on ogiebo.net | none yet |
+| Clofine Survey | Things close to home. The first round found lost asteroids of NASA's impact-risk list in old pictures | [clofine-survey](https://github.com/ogienet/clofine-survey) | [I](https://www.alphaxiv.org/abs/2612.clofine-survey-i-lost-asteroids-impact-risk-list) |
 
 **To cite a find,** give its number and the paper that lists it. `CITATION.cff` has the details, and GitHub shows them under "Cite this repository".
 
