@@ -55,7 +55,11 @@ With these four releases the Marion Survey is complete. The search goes on under
 
 ## Corrections since the papers were posted
 
-New versions of the papers, posted from December 24 to 26, 2026, have these corrections in them. Each paper lists its changes near the end.
+New versions of the papers, posted from December 24 to 27, 2026, have these corrections in them. Each paper lists its changes near the end.
+
+**December 27, 2026**
+
+- **Raw signals in another project.** Marion-19 b, 22 b and 32 b are also among the raw signals in the files of Derek Gathright's project [Transit Trials](https://github.com/derek/transit-trials) (files of November 25 to 27, 2026). Marion-19 b and 32 b failed the program's own tests, the signal of Marion-22 b is only the fifth strongest at its star, and we found no claim about any of the three there. Version 5 of paper I says so. No candidate and no number has changed.
 
 **December 26, 2026**
 
